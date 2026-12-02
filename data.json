@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:14:14+00:00",
+ "updated": "2026-12-02T21:19:53+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -187,7 +187,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -6.4%, price is -7.9% vs its 50-day average"
+     "note": "20-day move -6.4%, price is -8.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -203,7 +203,7 @@
     },
     "Real yields": {
      "score": -2,
-     "note": "US 10y real yield changed +0.34 pts in ~3 months (falling helps metals)"
+     "note": "US 10y real yield changed +0.43 pts in ~3 months (falling helps metals)"
     },
     "Fear (VIX)": {
      "score": 1,
@@ -234,7 +234,7 @@
     },
     "Real yields": {
      "score": -2,
-     "note": "US 10y real yield changed +0.34 pts in ~3 months (falling helps metals)"
+     "note": "US 10y real yield changed +0.43 pts in ~3 months (falling helps metals)"
     },
     "Fear (VIX)": {
      "score": 1,
@@ -264,11 +264,11 @@
      "note": "VIX 1-month change +10% (falling VIX helps stocks)"
     },
     "Bond yields": {
-     "score": 0,
-     "note": "US 10y yield changed +0.14 pts in ~3 months (falling helps stocks)"
+     "score": -1,
+     "note": "US 10y yield changed +0.27 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": -2,
+   "total": -3,
    "max": 10
   },
   "NAS100": {
@@ -291,11 +291,11 @@
      "note": "VIX 1-month change +10% (falling VIX helps stocks)"
     },
     "Bond yields": {
-     "score": 0,
-     "note": "US 10y yield changed +0.14 pts in ~3 months (falling helps stocks)"
+     "score": -1,
+     "note": "US 10y yield changed +0.27 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": -3,
+   "total": -4,
    "max": 10
   },
   "US30": {
@@ -318,11 +318,11 @@
      "note": "VIX 1-month change +10% (falling VIX helps stocks)"
     },
     "Bond yields": {
-     "score": 0,
-     "note": "US 10y yield changed +0.14 pts in ~3 months (falling helps stocks)"
+     "score": -1,
+     "note": "US 10y yield changed +0.27 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": -1,
+   "total": -2,
    "max": 10
   },
   "BTCUSD": {
@@ -354,11 +354,11 @@
   }
  },
  "macro": {
-  "real10": 2.78,
-  "y10": 4.93,
+  "real10": 2.88,
+  "y10": 5.06,
   "us_cpi_yoy": 4.08,
   "us_unemployment": 4.1,
-  "vix": 18.33,
-  "dxy": 104.84
+  "vix": 18.3,
+  "dxy": 104.85
  }
 }
