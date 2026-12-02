@@ -1,0 +1,141 @@
+{
+ "updated": "2026-12-02T19:51:04+00:00",
+ "factors": [
+  "Rates",
+  "COT",
+  "Seasonal",
+  "Technical"
+ ],
+ "live_factors": [
+  "Rates",
+  "COT",
+  "Seasonal",
+  "Technical"
+ ],
+ "currencies": {
+  "USD": {
+   "scores": {
+    "Rates": 1,
+    "COT": 1,
+    "Seasonal": -2,
+    "Technical": 2
+   },
+   "total": 2
+  },
+  "EUR": {
+   "scores": {
+    "Rates": -1,
+    "COT": -2,
+    "Seasonal": 1,
+    "Technical": -1
+   },
+   "total": -3
+  },
+  "GBP": {
+   "scores": {
+    "Rates": 1,
+    "COT": 2,
+    "Seasonal": -1,
+    "Technical": 0
+   },
+   "total": 2
+  },
+  "JPY": {
+   "scores": {
+    "Rates": -1,
+    "COT": 2,
+    "Seasonal": -1,
+    "Technical": 1
+   },
+   "total": 1
+  },
+  "CHF": {
+   "scores": {
+    "Rates": -2,
+    "COT": 2,
+    "Seasonal": 2,
+    "Technical": -1
+   },
+   "total": 1
+  },
+  "AUD": {
+   "scores": {
+    "Rates": 2,
+    "COT": -2,
+    "Seasonal": 0,
+    "Technical": -2
+   },
+   "total": -2
+  },
+  "CAD": {
+   "scores": {
+    "Rates": 0,
+    "COT": 1,
+    "Seasonal": 0,
+    "Technical": 1
+   },
+   "total": 2
+  },
+  "NZD": {
+   "scores": {
+    "Rates": 0,
+    "COT": -2,
+    "Seasonal": 1,
+    "Technical": 0
+   },
+   "total": -1
+  }
+ },
+ "cot": {
+  "USD": {
+   "net": 13151,
+   "pct": 69,
+   "date": "2026-11-24"
+  },
+  "EUR": {
+   "net": -122904,
+   "pct": 13,
+   "date": "2026-11-24"
+  },
+  "GBP": {
+   "net": -36613,
+   "pct": 85,
+   "date": "2026-11-24"
+  },
+  "JPY": {
+   "net": 139718,
+   "pct": 100,
+   "date": "2026-11-24"
+  },
+  "CHF": {
+   "net": -4035,
+   "pct": 100,
+   "date": "2026-11-24"
+  },
+  "AUD": {
+   "net": -184828,
+   "pct": 2,
+   "date": "2026-11-24"
+  },
+  "CAD": {
+   "net": -34971,
+   "pct": 73,
+   "date": "2026-11-24"
+  },
+  "NZD": {
+   "net": -63214,
+   "pct": 8,
+   "date": "2026-11-24"
+  }
+ },
+ "rates": {
+  "USD": 4.12,
+  "EUR": 2.0277272727,
+  "GBP": 3.71,
+  "JPY": 1.68127,
+  "CHF": -0.0415,
+  "AUD": 4.8,
+  "CAD": 2.4475,
+  "NZD": 3.25
+ }
+}
