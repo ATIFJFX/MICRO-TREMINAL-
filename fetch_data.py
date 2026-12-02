@@ -1,12 +1,18 @@
-"""Pulls real data and writes data.json. Sources: CFTC (COT), FRED (rates, macro), Yahoo Finance (prices)."""
+"""Pulls real data and writes data.json. Sources: CFTC (COT), FRED (rates, US macro), IMF (inflation, growth, jobs), Yahoo Finance (prices)."""
 import json, os, datetime as dt, urllib.request, urllib.parse
 import yfinance as yf
 
 CCY = ["USD", "EUR", "GBP", "JPY", "CHF", "AUD", "CAD", "NZD"]
-FACTORS = ["Rates", "COT", "Seasonal", "Technical"]
+FACTORS = ["Rates", "Inflation", "Growth", "Jobs", "COT", "Seasonal", "Technical"]
 CFTC = {"USD": "098662", "EUR": "099741", "GBP": "096742", "JPY": "097741",
         "CHF": "092741", "AUD": "232741", "CAD": "090741", "NZD": "112741"}
-FRED = {"USD": "US", "EUR": "EZ", "GBP": "GB", "JPY": "JP", "CHF": "CH", "AUD": "AU", "CAD": "CA", "NZD": "NZ"}
+CC2 = {"USD": "US", "EUR": "EZ", "GBP": "GB", "JPY": "JP", "CHF": "CH", "AUD": "AU", "CAD": "CA", "NZD": "NZ"}
+RATE_IDS = {c: [f"IR3TIB01{x}M156N", f"IRSTCI01{x}M156N", f"IRSTCB01{x}M156N"] for c, x in CC2.items()}
+RATE_IDS["USD"] = ["FEDFUNDS"] + RATE_IDS["USD"]
+RATE_IDS["EUR"] = ["ECBDFR"] + RATE_IDS["EUR"]
+RATE_IDS["GBP"] = ["IUDSOIA"] + RATE_IDS["GBP"]
+IMF_CODE = {"USD": ["USA"], "EUR": ["EURO", "EA"], "GBP": ["GBR"], "JPY": ["JPN"],
+            "CHF": ["CHE"], "AUD": ["AUS"], "CAD": ["CAN"], "NZD": ["NZL"]}
 PAIRS = {"EUR": ("EURUSD=X", 1), "GBP": ("GBPUSD=X", 1), "AUD": ("AUDUSD=X", 1), "NZD": ("NZDUSD=X", 1),
          "JPY": ("USDJPY=X", -1), "CHF": ("USDCHF=X", -1), "CAD": ("USDCAD=X", -1)}
 # name: (Yahoo ticker, type, CFTC contract code)
@@ -16,7 +22,7 @@ ASSETS = {"XAUUSD (Gold)": ("GC=F", "metal", "088691"), "XAGUSD (Silver)": ("SI=
 
 def get_json(url):
     req = urllib.request.Request(url, headers={"User-Agent": "confluence-desk/1.0"})
-    with urllib.request.urlopen(req, timeout=30) as r:
+    with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)
 
 def rank_scores(vals):
@@ -54,6 +60,7 @@ def cot():
     return out, scores
 
 def fred_obs(sid, n):
+    """Returns [(date, value), ...] newest first."""
     key = os.environ.get("FRED_API_KEY")
     if not key:
         return []
@@ -61,21 +68,51 @@ def fred_obs(sid, n):
         q = urllib.parse.urlencode({"series_id": sid, "api_key": key, "file_type": "json",
                                     "sort_order": "desc", "limit": str(n)})
         obs = get_json("https://api.stlouisfed.org/fred/series/observations?" + q)["observations"]
-        return [float(o["value"]) for o in obs if o["value"] != "."]
+        return [(o["date"], float(o["value"])) for o in obs if o["value"] != "."]
     except Exception as e:
         print("FRED failed", sid, e)
         return []
 
 def rates():
+    """Short-term interest rate per currency. Skips any series whose latest reading is older than 150 days."""
     if not os.environ.get("FRED_API_KEY"):
         print("No FRED_API_KEY: Rates factor skipped")
-        return {}, {}
-    vals = {}
-    for c, cc in FRED.items():
-        o = fred_obs(f"IR3TIB01{cc}M156N", 6)
-        if o:
-            vals[c] = o[0]
-    return vals, rank_scores(vals)
+        return {}, {}, {}
+    vals, used, today = {}, {}, dt.date.today()
+    for c, ids in RATE_IDS.items():
+        for sid in ids:
+            o = fred_obs(sid, 6)
+            if not o:
+                continue
+            d, v = o[0]
+            if (today - dt.date.fromisoformat(d)).days <= 150:
+                vals[c], used[c] = v, f"{sid} ({d})"
+                break
+            print("Stale series skipped:", sid, d)
+    return vals, rank_scores(vals), used
+
+def imf():
+    """Inflation, real GDP growth and unemployment for this year (IMF World Economic Outlook, annual)."""
+    year = str(dt.date.today().year)
+    raw = {"Inflation": {}, "Growth": {}, "Jobs": {}}
+    for factor, ind in (("Inflation", "PCPIPCH"), ("Growth", "NGDP_RPCH"), ("Jobs", "LUR")):
+        try:
+            data = get_json(f"https://www.imf.org/external/datamapper/api/v1/{ind}")["values"][ind]
+        except Exception as e:
+            print("IMF failed", ind, e)
+            continue
+        for c, codes in IMF_CODE.items():
+            for code in codes:
+                v = data.get(code, {}).get(year)
+                if v is not None:
+                    raw[factor][c] = float(v)
+                    break
+            else:
+                print("IMF missing", ind, c)
+    scores = {"Inflation": rank_scores(raw["Inflation"]),
+              "Growth": rank_scores(raw["Growth"]),
+              "Jobs": rank_scores({c: -v for c, v in raw["Jobs"].items()})}  # lower unemployment = stronger
+    return raw, scores, year
 
 def prices():
     tickers = [t for t, _ in PAIRS.values()]
@@ -99,17 +136,19 @@ def prices():
     return rank_scores(tech), rank_scores(seas)
 
 def macro_data():
+    def vals(sid, n):
+        return [v for _, v in fred_obs(sid, n)]
     m = {}
-    r = fred_obs("DFII10", 70)
+    r = vals("DFII10", 70)
     if len(r) > 20:
         m["real10"] = r[0]; m["real10_chg"] = r[0] - r[min(60, len(r) - 1)]
-    y = fred_obs("DGS10", 70)
+    y = vals("DGS10", 70)
     if len(y) > 20:
         m["y10"] = y[0]; m["y10_chg"] = y[0] - y[min(60, len(y) - 1)]
-    c = fred_obs("CPIAUCSL", 14)
+    c = vals("CPIAUCSL", 14)
     if len(c) >= 13:
         m["us_cpi_yoy"] = (c[0] / c[12] - 1) * 100
-    u = fred_obs("UNRATE", 1)
+    u = vals("UNRATE", 1)
     if u:
         m["us_unemployment"] = u[0]
     return m
@@ -166,14 +205,20 @@ def assets(m):
 
 def main():
     cot_data, cot_s = cot()
-    rate_vals, rate_s = rates()
+    rate_vals, rate_s, rate_used = rates()
+    imf_raw, imf_s, imf_year = imf()
     tech_s, seas_s = prices()
-    by_factor = {"Rates": rate_s, "COT": cot_s, "Seasonal": seas_s, "Technical": tech_s}
+    by_factor = {"Rates": rate_s, "Inflation": imf_s["Inflation"], "Growth": imf_s["Growth"],
+                 "Jobs": imf_s["Jobs"], "COT": cot_s, "Seasonal": seas_s, "Technical": tech_s}
     live = [f for f in FACTORS if by_factor[f]]
     cur = {}
     for c in CCY:
         sc = {f: by_factor[f].get(c) for f in FACTORS}
         cur[c] = {"scores": sc, "total": sum(v for v in sc.values() if v is not None)}
+    fv = {"Rates": {c: f"{v:.2f}%" for c, v in rate_vals.items()},
+          "Inflation": {c: f"{v:.1f}%" for c, v in imf_raw["Inflation"].items()},
+          "Growth": {c: f"{v:.1f}%" for c, v in imf_raw["Growth"].items()},
+          "Jobs": {c: f"{v:.1f}% jobless" for c, v in imf_raw["Jobs"].items()}}
     macro, asset_data = macro_data(), {}
     try:
         asset_data = assets(macro)
@@ -182,7 +227,8 @@ def main():
     macro = {k: round(v, 2) for k, v in macro.items() if not k.endswith("_chg")}
     json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                "factors": FACTORS, "live_factors": live, "currencies": cur, "cot": cot_data,
-               "rates": rate_vals, "assets": asset_data, "macro": macro},
+               "factor_vals": fv, "imf_year": imf_year, "rate_series": rate_used,
+               "assets": asset_data, "macro": macro},
               open("data.json", "w"), indent=1)
     print("Wrote data.json, live factors:", live, "assets:", list(asset_data))
 
