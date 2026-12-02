@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Confluence Desk</title>
+<style>
+:root{--bg:#f3f5fa;--sf:#fff;--ink:#1b2140;--mut:#6b7394;--ln:#dfe3ef;--bull:#0f8fa3;--bear:#d9563c;--bb:15,143,163;--rb:217,86,60}
+@media (prefers-color-scheme:dark){:root{--bg:#171a2e;--sf:#20243d;--ink:#e8ebf8;--mut:#98a0c4;--ln:#31365a;--bull:#47c3d6;--bear:#f0806a;--bb:71,195,214;--rb:240,128,106}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+.wrap{max-width:1050px;margin:0 auto;padding:20px 16px 48px}h1{margin:0;font-size:26px;letter-spacing:-.4px}
+h2{font-size:17px;margin:0 0 4px}.sub{color:var(--mut);font-size:14px;margin:2px 0 0}
+section{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:18px;margin-top:16px}
+#status{font-size:13px;margin-top:6px}.ok{color:var(--bull)}.bad{color:var(--bear)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}
+th,td{padding:7px 8px;text-align:center}th{color:var(--mut);font-weight:500;font-size:13px}
+td:first-child,th:first-child{text-align:left;font-weight:700}td.c{border-radius:6px;font-weight:700}
+.row{display:grid;grid-template-columns:48px 1fr 44px;gap:10px;align-items:center;margin-top:8px}
+.track{position:relative;height:20px;background:rgba(128,128,160,.12);border-radius:6px}
+.track::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--mut)}
+.fill{position:absolute;top:0;bottom:0;border-radius:6px}.num{text-align:right;font-weight:700}
+.pairs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:12px}
+.pair{border:1px solid var(--ln);border-radius:10px;padding:10px 12px}.pair small{color:var(--mut)}
+.bar{height:6px;border-radius:4px;background:rgba(128,128,160,.15);overflow:hidden;margin:6px 0}.bar i{display:block;height:100%}
+</style></head><body><div class="wrap">
+<h1>Confluence Desk</h1><p class="sub">Live currency strength from CFTC, FRED and market prices.</p><div id="status"></div>
+<section><h2>Currency strength</h2><p class="sub" id="rng"></p><div id="st"></div></section>
+<section><h2>Factor heatmap</h2><p class="sub">Each factor ranks the 8 currencies from −2 to +2. A dash means that factor has no data yet.</p><div class="scroll"><table id="heat"></table></div></section>
+<section><h2>Pair rankings</h2><p class="sub">Strongest currency against weakest.</p><div class="pairs" id="pairs"></div></section>
+<section><h2>Speculator positioning (COT)</h2><div class="scroll"><table id="cot"></table></div></section>
+</div>
+<script>
+var D=null;
+function sg(v){return v>0?"+"+v:""+v}
+function col(v,m){var a=Math.min(Math.abs(v)/m,1);return"rgba(var(--"+(v>=0?"bb":"rb")+"),"+(.1+a*.55)+")"}
+function set(id,h){document.getElementById(id).innerHTML=h}
+function render(){
+ var C=Object.keys(D.currencies),F=D.factors,T=function(k){return D.currencies[k].total},mx=Math.max(2*D.live_factors.length,2);
+ var srt=C.slice().sort(function(a,b){return T(b)-T(a)});
+ var age=(Date.now()-new Date(D.updated))/36e5,s=document.getElementById("status");
+ s.className=age>3?"bad":"ok";
+ s.textContent="Data updated "+(age<1?Math.round(age*60)+" min":age.toFixed(1)+" h")+" ago"+(age>3?" (feed looks stale)":"")+". Live factors: "+D.live_factors.join(", ")+".";
+ document.getElementById("rng").textContent="Sum of live factor scores, range −"+mx+" to +"+mx+".";
+ set("st",srt.map(function(k){var v=T(k),w=Math.abs(v)/mx*50,c=v>=0?"var(--bull)":"var(--bear)";
+  return'<div class="row"><b>'+k+'</b><div class="track"><div class="fill" style="'+(v>=0?"left":"right")+':50%;width:'+w+'%;background:'+c+'"></div></div><span class="num" style="color:'+c+'">'+sg(v)+"</span></div>"}).join(""));
+ set("heat","<tr><th>Currency</th>"+F.map(function(f){return"<th>"+f+"</th>"}).join("")+"<th>Total</th></tr>"+srt.map(function(k){
+  return"<tr><td>"+k+"</td>"+F.map(function(f){var v=D.currencies[k].scores[f];return v==null?"<td>–</td>":'<td class="c" style="background:'+col(v,2)+'">'+sg(v)+"</td>"}).join("")+'<td class="c" style="background:'+col(T(k),mx)+'">'+sg(T(k))+"</td></tr>"}).join(""));
+ var P=[];for(var i=0;i<C.length;i++)for(var j=i+1;j<C.length;j++){var a=C[i],b=C[j],s2=T(a)-T(b);if(s2<0){var t=a;a=b;b=t;s2=-s2}P.push([a,b,s2])}
+ P.sort(function(x,y){return y[2]-x[2]});
+ set("pairs",P.slice(0,12).map(function(p){return'<div class="pair"><b>'+p[0]+"/"+p[1]+'</b> <small>Long · gap '+p[2]+'</small><div class="bar"><i style="width:'+Math.min(p[2]/(2*mx)*100,100)+'%;background:var(--bull)"></i></div></div>'}).join(""));
+ set("cot","<tr><th>Currency</th><th>Net position</th><th>52-week percentile</th><th>Report date</th></tr>"+C.map(function(k){var c=D.cot[k];
+  return c?"<tr><td>"+k+"</td><td>"+(c.net>0?"+":"")+c.net.toLocaleString("en-US")+'</td><td><div class="bar"><i style="width:'+c.pct+"%;background:"+(c.pct>=50?"var(--bull)":"var(--bear)")+'"></i></div><small>'+c.pct+"</small></td><td>"+c.date+"</td></tr>":"<tr><td>"+k+"</td><td colspan=3>–</td></tr>"}).join(""));
+}
+function load(){fetch("data.json?t="+Date.now()).then(function(r){return r.json()}).then(function(j){D=j;render()}).catch(function(){var s=document.getElementById("status");s.className="bad";s.textContent="Could not load data.json. Run the update workflow once."})}
+load();setInterval(load,300000);
+</script></body></html>
