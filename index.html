@@ -47,9 +47,11 @@ function inst(){
  if(v.indexOf("fx:")==0){
   var p=v.slice(3),b=p.slice(0,3),q=p.slice(3);title=b+"/"+q;rm=4;
   D.live_factors.forEach(function(f){var sb=D.currencies[b].scores[f],sq=D.currencies[q].scores[f];if(sb==null||sq==null)return;
-   var d=sb-sq;rows.push({f:f,t:b+" "+sg(sb)+" vs "+q+" "+sg(sq),s:d});tot+=d;mx+=4});
+   var fv=(D.factor_vals||{})[f],txt=(fv&&fv[b]&&fv[q])?b+" "+fv[b]+" vs "+q+" "+fv[q]:b+" "+sg(sb)+" vs "+q+" "+sg(sq);
+   var d=sb-sq;rows.push({f:f,t:txt,s:d});tot+=d;mx+=4});
   head="<tr><th>Factor</th><th>Reading</th><th>Edge for "+b+"</th></tr>";
   [b,q].forEach(function(c){var k=D.cot[c];if(k)extra+="<p class='sub'>"+c+" speculators: net "+(k.net>0?"+":"")+k.net.toLocaleString("en-US")+" (percentile "+k.pct+", report of "+k.date+")</p>"});
+  extra+="<p class='sub'>Inflation, Growth and Jobs use IMF estimates for "+(D.imf_year||"this year")+" (yearly, updated a few times a year). Higher inflation counts as bullish because it pushes central banks toward higher rates. Factors without data for either currency are left out.</p>";
  }else{
   var a=D.assets[v.slice(3)];title=v.slice(3);tot=a.total;mx=a.max;
   Object.keys(a.factors).forEach(function(f){rows.push({f:f,t:a.factors[f].note,s:a.factors[f].score})});
