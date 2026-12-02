@@ -1,4 +1,4 @@
-"""Pulls real data and writes data.json. Sources: CFTC (COT), FRED (rates, US macro), IMF (inflation, growth, jobs), Yahoo Finance (prices)."""
+"""Pulls real data and writes data.json. Sources: CFTC (COT), FRED (rates, US macro), IMF / World Bank (inflation, growth, jobs), Yahoo Finance (prices)."""
 import json, os, datetime as dt, urllib.request, urllib.parse
 import yfinance as yf
 
@@ -13,6 +13,11 @@ RATE_IDS["EUR"] = ["ECBDFR"] + RATE_IDS["EUR"]
 RATE_IDS["GBP"] = ["IUDSOIA"] + RATE_IDS["GBP"]
 IMF_CODE = {"USD": ["USA"], "EUR": ["EURO", "EA"], "GBP": ["GBR"], "JPY": ["JPN"],
             "CHF": ["CHE"], "AUD": ["AUS"], "CAD": ["CAN"], "NZD": ["NZL"]}
+IMF_IND = {"Inflation": "PCPIPCH", "Growth": "NGDP_RPCH", "Jobs": "LUR"}
+WB_CODE = {"USD": "USA", "EUR": "EMU", "GBP": "GBR", "JPY": "JPN", "CHF": "CHE", "AUD": "AUS", "CAD": "CAN", "NZD": "NZL"}
+WB_IND = {"Inflation": "FP.CPI.TOTL.ZG", "Growth": "NY.GDP.MKTP.KD.ZG", "Jobs": "SL.UEM.TOTL.ZS"}
+BROWSER = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+           "Accept": "application/json,text/plain,*/*"}
 PAIRS = {"EUR": ("EURUSD=X", 1), "GBP": ("GBPUSD=X", 1), "AUD": ("AUDUSD=X", 1), "NZD": ("NZDUSD=X", 1),
          "JPY": ("USDJPY=X", -1), "CHF": ("USDCHF=X", -1), "CAD": ("USDCAD=X", -1)}
 # name: (Yahoo ticker, type, CFTC contract code)
@@ -20,8 +25,8 @@ ASSETS = {"XAUUSD (Gold)": ("GC=F", "metal", "088691"), "XAGUSD (Silver)": ("SI=
           "SPX500": ("^GSPC", "index", "13874A"), "NAS100": ("^NDX", "index", "209742"),
           "US30": ("^DJI", "index", "124603"), "BTCUSD": ("BTC-USD", "crypto", "133741")}
 
-def get_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "confluence-desk/1.0"})
+def get_json(url, headers=None):
+    req = urllib.request.Request(url, headers=headers or {"User-Agent": "confluence-desk/1.0"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)
 
@@ -91,28 +96,63 @@ def rates():
             print("Stale series skipped:", sid, d)
     return vals, rank_scores(vals), used
 
-def imf():
-    """Inflation, real GDP growth and unemployment for this year (IMF World Economic Outlook, annual)."""
+def imf_factor(ind):
     year = str(dt.date.today().year)
-    raw = {"Inflation": {}, "Growth": {}, "Jobs": {}}
-    for factor, ind in (("Inflation", "PCPIPCH"), ("Growth", "NGDP_RPCH"), ("Jobs", "LUR")):
+    data = get_json(f"https://www.imf.org/external/datamapper/api/v1/{ind}", BROWSER)["values"][ind]
+    out = {}
+    for c, codes in IMF_CODE.items():
+        for code in codes:
+            v = data.get(code, {}).get(year)
+            if v is not None:
+                out[c] = float(v)
+                break
+    return out
+
+def wb_factor(ind):
+    url = f"https://api.worldbank.org/v2/country/{';'.join(WB_CODE.values())}/indicator/{ind}?format=json&mrnev=1&per_page=100"
+    rows = get_json(url, BROWSER)[1] or []
+    inv = {v: k for k, v in WB_CODE.items()}
+    out, years = {}, {}
+    for r in rows:
+        c = inv.get(r.get("countryiso3code"))
+        if c and r.get("value") is not None:
+            out[c] = float(r["value"])
+            years[c] = r.get("date")
+    return out, years
+
+def macro_countries():
+    """Inflation, growth, unemployment per currency. IMF first, World Bank if IMF refuses."""
+    raw, sfx, used = {}, {}, set()
+    for factor in ("Inflation", "Growth", "Jobs"):
+        vals = {}
         try:
-            data = get_json(f"https://www.imf.org/external/datamapper/api/v1/{ind}")["values"][ind]
+            vals = imf_factor(IMF_IND[factor])
+            if len(vals) >= 3:
+                used.add("IMF")
         except Exception as e:
-            print("IMF failed", ind, e)
-            continue
-        for c, codes in IMF_CODE.items():
-            for code in codes:
-                v = data.get(code, {}).get(year)
-                if v is not None:
-                    raw[factor][c] = float(v)
-                    break
-            else:
-                print("IMF missing", ind, c)
+            print("IMF failed", factor, e)
+        if len(vals) < 3:
+            try:
+                vals, years = wb_factor(WB_IND[factor])
+                for c, y in years.items():
+                    sfx[(factor, c)] = f" ({y})"
+                used.add("World Bank")
+            except Exception as e:
+                print("World Bank failed", factor, e)
+                vals = {}
+        raw[factor] = vals
     scores = {"Inflation": rank_scores(raw["Inflation"]),
               "Growth": rank_scores(raw["Growth"]),
               "Jobs": rank_scores({c: -v for c, v in raw["Jobs"].items()})}  # lower unemployment = stronger
-    return raw, scores, year
+    if used == {"IMF"}:
+        note = f"IMF estimates for {dt.date.today().year} (yearly, updated a few times a year)"
+    elif used == {"World Bank"}:
+        note = "World Bank yearly figures, newest year available per country (often 1-2 years old, year shown in brackets)"
+    elif used:
+        note = "IMF and World Bank yearly figures (World Bank values show their year in brackets and can be 1-2 years old)"
+    else:
+        note = "no data available"
+    return raw, scores, note, sfx
 
 def prices():
     tickers = [t for t, _ in PAIRS.values()]
@@ -206,19 +246,19 @@ def assets(m):
 def main():
     cot_data, cot_s = cot()
     rate_vals, rate_s, rate_used = rates()
-    imf_raw, imf_s, imf_year = imf()
+    mac_raw, mac_s, mac_note, mac_sfx = macro_countries()
     tech_s, seas_s = prices()
-    by_factor = {"Rates": rate_s, "Inflation": imf_s["Inflation"], "Growth": imf_s["Growth"],
-                 "Jobs": imf_s["Jobs"], "COT": cot_s, "Seasonal": seas_s, "Technical": tech_s}
+    by_factor = {"Rates": rate_s, "Inflation": mac_s["Inflation"], "Growth": mac_s["Growth"],
+                 "Jobs": mac_s["Jobs"], "COT": cot_s, "Seasonal": seas_s, "Technical": tech_s}
     live = [f for f in FACTORS if by_factor[f]]
     cur = {}
     for c in CCY:
         sc = {f: by_factor[f].get(c) for f in FACTORS}
         cur[c] = {"scores": sc, "total": sum(v for v in sc.values() if v is not None)}
     fv = {"Rates": {c: f"{v:.2f}%" for c, v in rate_vals.items()},
-          "Inflation": {c: f"{v:.1f}%" for c, v in imf_raw["Inflation"].items()},
-          "Growth": {c: f"{v:.1f}%" for c, v in imf_raw["Growth"].items()},
-          "Jobs": {c: f"{v:.1f}% jobless" for c, v in imf_raw["Jobs"].items()}}
+          "Inflation": {c: f"{v:.1f}%{mac_sfx.get(('Inflation', c), '')}" for c, v in mac_raw["Inflation"].items()},
+          "Growth": {c: f"{v:.1f}%{mac_sfx.get(('Growth', c), '')}" for c, v in mac_raw["Growth"].items()},
+          "Jobs": {c: f"{v:.1f}% jobless{mac_sfx.get(('Jobs', c), '')}" for c, v in mac_raw["Jobs"].items()}}
     macro, asset_data = macro_data(), {}
     try:
         asset_data = assets(macro)
@@ -227,10 +267,10 @@ def main():
     macro = {k: round(v, 2) for k, v in macro.items() if not k.endswith("_chg")}
     json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                "factors": FACTORS, "live_factors": live, "currencies": cur, "cot": cot_data,
-               "factor_vals": fv, "imf_year": imf_year, "rate_series": rate_used,
+               "factor_vals": fv, "imf_note": mac_note, "rate_series": rate_used,
                "assets": asset_data, "macro": macro},
               open("data.json", "w"), indent=1)
-    print("Wrote data.json, live factors:", live, "assets:", list(asset_data))
+    print("Wrote data.json, live factors:", live, "assets:", list(asset_data), "| macro source:", mac_note)
 
 if __name__ == "__main__":
     main()
