@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:51:04+00:00",
+ "updated": "2026-12-02T21:01:47+00:00",
  "factors": [
   "Rates",
   "COT",
@@ -137,5 +137,185 @@
   "AUD": 4.8,
   "CAD": 2.4475,
   "NZD": 3.25
+ },
+ "assets": {
+  "XAUUSD (Gold)": {
+   "type": "metal",
+   "factors": {
+    "Momentum": {
+     "score": -2,
+     "note": "20-day move -6.3%, price is -7.8% vs its 50-day average"
+    },
+    "Seasonal": {
+     "score": 2,
+     "note": "Average December return in past years: +2.7%"
+    },
+    "COT (big speculators)": {
+     "score": -2,
+     "note": "Net position +157,349, at the 6th percentile of the last 52 weeks"
+    },
+    "Dollar": {
+     "score": -2,
+     "note": "Dollar index 1-month move +2.9% (weaker dollar helps metals)"
+    },
+    "Real yields": {
+     "score": -2,
+     "note": "US 10y real yield changed +0.34 pts in ~3 months (falling helps metals)"
+    },
+    "Fear (VIX)": {
+     "score": 0,
+     "note": "VIX 1-month change +10% (rising fear helps safe havens)"
+    }
+   },
+   "total": -6,
+   "max": 12
+  },
+  "XAGUSD (Silver)": {
+   "type": "metal",
+   "factors": {
+    "Momentum": {
+     "score": -2,
+     "note": "20-day move -9.4%, price is -15.6% vs its 50-day average"
+    },
+    "Seasonal": {
+     "score": 2,
+     "note": "Average December return in past years: +5.9%"
+    },
+    "COT (big speculators)": {
+     "score": -2,
+     "note": "Net position +15,839, at the 2th percentile of the last 52 weeks"
+    },
+    "Dollar": {
+     "score": -2,
+     "note": "Dollar index 1-month move +2.9% (weaker dollar helps metals)"
+    },
+    "Real yields": {
+     "score": -2,
+     "note": "US 10y real yield changed +0.34 pts in ~3 months (falling helps metals)"
+    },
+    "Fear (VIX)": {
+     "score": 0,
+     "note": "VIX 1-month change +10% (rising fear helps safe havens)"
+    }
+   },
+   "total": -6,
+   "max": 12
+  },
+  "SPX500": {
+   "type": "index",
+   "factors": {
+    "Momentum": {
+     "score": -2,
+     "note": "20-day move -2.2%, price is -2.3% vs its 50-day average"
+    },
+    "Seasonal": {
+     "score": 0,
+     "note": "Average December return in past years: +0.1%"
+    },
+    "COT (big speculators)": {
+     "score": 1,
+     "note": "Net position -52,246, at the 79th percentile of the last 52 weeks"
+    },
+    "Volatility (VIX)": {
+     "score": 0,
+     "note": "VIX 1-month change +10% (falling VIX helps stocks)"
+    },
+    "Bond yields": {
+     "score": 0,
+     "note": "US 10y yield changed +0.14 pts in ~3 months (falling helps stocks)"
+    }
+   },
+   "total": -1,
+   "max": 10
+  },
+  "NAS100": {
+   "type": "index",
+   "factors": {
+    "Momentum": {
+     "score": -2,
+     "note": "20-day move -2.9%, price is -5.1% vs its 50-day average"
+    },
+    "Seasonal": {
+     "score": 0,
+     "note": "Average December return in past years: -0.1%"
+    },
+    "COT (big speculators)": {
+     "score": 0,
+     "note": "Net position +14,429, at the 54th percentile of the last 52 weeks"
+    },
+    "Volatility (VIX)": {
+     "score": 0,
+     "note": "VIX 1-month change +10% (falling VIX helps stocks)"
+    },
+    "Bond yields": {
+     "score": 0,
+     "note": "US 10y yield changed +0.14 pts in ~3 months (falling helps stocks)"
+    }
+   },
+   "total": -2,
+   "max": 10
+  },
+  "US30": {
+   "type": "index",
+   "factors": {
+    "Momentum": {
+     "score": -1,
+     "note": "20-day move -1.0%, price is -0.5% vs its 50-day average"
+    },
+    "Seasonal": {
+     "score": 0,
+     "note": "Average December return in past years: +0.3%"
+    },
+    "COT (big speculators)": {
+     "score": 1,
+     "note": "Net position +7,556, at the 62th percentile of the last 52 weeks"
+    },
+    "Volatility (VIX)": {
+     "score": 0,
+     "note": "VIX 1-month change +10% (falling VIX helps stocks)"
+    },
+    "Bond yields": {
+     "score": 0,
+     "note": "US 10y yield changed +0.14 pts in ~3 months (falling helps stocks)"
+    }
+   },
+   "total": 0,
+   "max": 10
+  },
+  "BTCUSD": {
+   "type": "crypto",
+   "factors": {
+    "Momentum": {
+     "score": -2,
+     "note": "20-day move -16.6%, price is -17.3% vs its 50-day average"
+    },
+    "Seasonal": {
+     "score": 2,
+     "note": "Average December return in past years: +8.7%"
+    },
+    "COT (big speculators)": {
+     "score": 1,
+     "note": "Net position +2,519, at the 69th percentile of the last 52 weeks"
+    },
+    "Volatility (VIX)": {
+     "score": 0,
+     "note": "VIX 1-month change +10% (risk appetite)"
+    },
+    "Dollar": {
+     "score": -2,
+     "note": "Dollar index 1-month move +2.9%"
+    }
+   },
+   "total": -1,
+   "max": 10
+  }
+ },
+ "macro": {
+  "real10": 2.78,
+  "y10": 4.93,
+  "us_cpi_yoy": 4.08,
+  "us_unemployment": 4.1,
+  "vix": 18.19,
+  "dxy": 104.83
  }
 }
