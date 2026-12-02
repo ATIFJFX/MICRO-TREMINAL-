@@ -10,42 +10,72 @@
 h2{font-size:17px;margin:0 0 4px}.sub{color:var(--mut);font-size:14px;margin:2px 0 0}
 section{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:18px;margin-top:16px}
 #status{font-size:13px;margin-top:6px}.ok{color:var(--bull)}.bad{color:var(--bear)}
+select{font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--ln);background:var(--sf);color:var(--ink);min-width:220px;margin-top:8px}
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}
 th,td{padding:7px 8px;text-align:center}th{color:var(--mut);font-weight:500;font-size:13px}
-td:first-child,th:first-child{text-align:left;font-weight:700}td.c{border-radius:6px;font-weight:700}
-.row{display:grid;grid-template-columns:48px 1fr 44px;gap:10px;align-items:center;margin-top:8px}
+td:first-child,th:first-child{text-align:left;font-weight:700}td.c{border-radius:6px;font-weight:700}td.n{text-align:left;color:var(--mut)}
+.bias{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.bias b{font-size:24px}.row{display:grid;grid-template-columns:48px 1fr 44px;gap:10px;align-items:center;margin-top:8px}
 .track{position:relative;height:20px;background:rgba(128,128,160,.12);border-radius:6px}
 .track::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--mut)}
 .fill{position:absolute;top:0;bottom:0;border-radius:6px}.num{text-align:right;font-weight:700}
-.pairs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:12px}
-.pair{border:1px solid var(--ln);border-radius:10px;padding:10px 12px}.pair small{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:10px}
+.card{border:1px solid var(--ln);border-radius:10px;padding:10px 12px}.card small{color:var(--mut);display:block}.card b{font-size:20px}
 .bar{height:6px;border-radius:4px;background:rgba(128,128,160,.15);overflow:hidden;margin:6px 0}.bar i{display:block;height:100%}
 </style></head><body><div class="wrap">
-<h1>Confluence Desk</h1><p class="sub">Live currency strength from CFTC, FRED and market prices.</p><div id="status"></div>
+<h1>Confluence Desk</h1><p class="sub">Pick any pair and see what its fundamentals say.</p><div id="status"></div>
+<section><h2>Pair fundamentals</h2><select id="sel"></select><div id="inst"></div></section>
+<section><h2>US macro snapshot</h2><div class="grid" id="macro"></div></section>
 <section><h2>Currency strength</h2><p class="sub" id="rng"></p><div id="st"></div></section>
-<section><h2>Factor heatmap</h2><p class="sub">Each factor ranks the 8 currencies from −2 to +2. A dash means that factor has no data yet.</p><div class="scroll"><table id="heat"></table></div></section>
-<section><h2>Pair rankings</h2><p class="sub">Strongest currency against weakest.</p><div class="pairs" id="pairs"></div></section>
+<section><h2>Factor heatmap</h2><p class="sub">Each factor ranks the 8 currencies from −2 to +2. A dash means no data yet.</p><div class="scroll"><table id="heat"></table></div></section>
 <section><h2>Speculator positioning (COT)</h2><div class="scroll"><table id="cot"></table></div></section>
 </div>
 <script>
-var D=null;
+var D=null,FX="EURUSD GBPUSD AUDUSD NZDUSD USDJPY USDCHF USDCAD EURGBP EURJPY EURCHF EURAUD EURCAD EURNZD GBPJPY GBPCHF GBPAUD GBPCAD GBPNZD AUDJPY AUDCHF AUDCAD AUDNZD NZDJPY NZDCHF NZDCAD CADJPY CADCHF CHFJPY".split(" ");
+var ML={real10:"US 10y real yield %",y10:"US 10y yield %",us_cpi_yoy:"US inflation (CPI, yearly) %",us_unemployment:"US unemployment %",vix:"VIX (fear index)",dxy:"Dollar index (DXY)"};
 function sg(v){return v>0?"+"+v:""+v}
 function col(v,m){var a=Math.min(Math.abs(v)/m,1);return"rgba(var(--"+(v>=0?"bb":"rb")+"),"+(.1+a*.55)+")"}
 function set(id,h){document.getElementById(id).innerHTML=h}
+function build(){
+ var s=document.getElementById("sel"),keep=s.value,h='<optgroup label="Forex">'+FX.map(function(p){return'<option value="fx:'+p+'">'+p.slice(0,3)+"/"+p.slice(3)+"</option>"}).join("")+"</optgroup>";
+ var A=Object.keys(D.assets||{});
+ if(A.length)h+='<optgroup label="Metals, indices, crypto">'+A.map(function(a){return'<option value="as:'+a+'">'+a+"</option>"}).join("")+"</optgroup>";
+ s.innerHTML=h;if(keep)s.value=keep;s.onchange=inst;
+}
+function inst(){
+ var v=document.getElementById("sel").value,rows=[],tot=0,mx=0,rm=2,head="",extra="",title;
+ if(v.indexOf("fx:")==0){
+  var p=v.slice(3),b=p.slice(0,3),q=p.slice(3);title=b+"/"+q;rm=4;
+  D.live_factors.forEach(function(f){var sb=D.currencies[b].scores[f],sq=D.currencies[q].scores[f];if(sb==null||sq==null)return;
+   var d=sb-sq;rows.push({f:f,t:b+" "+sg(sb)+" vs "+q+" "+sg(sq),s:d});tot+=d;mx+=4});
+  head="<tr><th>Factor</th><th>Reading</th><th>Edge for "+b+"</th></tr>";
+  [b,q].forEach(function(c){var k=D.cot[c];if(k)extra+="<p class='sub'>"+c+" speculators: net "+(k.net>0?"+":"")+k.net.toLocaleString("en-US")+" (percentile "+k.pct+", report of "+k.date+")</p>"});
+ }else{
+  var a=D.assets[v.slice(3)];title=v.slice(3);tot=a.total;mx=a.max;
+  Object.keys(a.factors).forEach(function(f){rows.push({f:f,t:a.factors[f].note,s:a.factors[f].score})});
+  head="<tr><th>Factor</th><th style='text-align:left'>Why</th><th>Score</th></tr>";
+ }
+ var r=mx?tot/mx:0,lab=r>=.4?"Bullish":r>=.15?"Mild bullish":r<=-.4?"Bearish":r<=-.15?"Mild bearish":"Neutral",c=r>=.15?"var(--bull)":r<=-.15?"var(--bear)":"var(--mut)";
+ var up=rows.filter(function(x){return x.s>0}).sort(function(x,y){return y.s-x.s}).map(function(x){return x.f}).slice(0,3),
+ dn=rows.filter(function(x){return x.s<0}).sort(function(x,y){return x.s-y.s}).map(function(x){return x.f}).slice(0,3);
+ var sum="Supporting: "+(up.join(", ")||"none")+". Against: "+(dn.join(", ")||"none")+".";
+ set("inst",'<div class="bias"><div><b style="color:'+c+'">'+title+" · "+lab+'</b><div class="sub">'+sum+'</div></div><div class="num" style="font-size:20px;color:'+c+'">'+sg(tot)+" / "+mx+"</div></div>"+
+  '<div class="scroll" style="margin-top:10px"><table>'+head+rows.map(function(x){return"<tr><td>"+x.f+'</td><td class="n" style="text-align:left">'+x.t+'</td><td class="c" style="background:'+col(x.s,rm)+'">'+sg(x.s)+"</td></tr>"}).join("")+"</table></div>"+extra+
+  "<p class='sub'>Scores show where fundamentals lean. They are not a trade signal or a guarantee.</p>");
+}
 function render(){
  var C=Object.keys(D.currencies),F=D.factors,T=function(k){return D.currencies[k].total},mx=Math.max(2*D.live_factors.length,2);
  var srt=C.slice().sort(function(a,b){return T(b)-T(a)});
  var age=(Date.now()-new Date(D.updated))/36e5,s=document.getElementById("status");
  s.className=age>3?"bad":"ok";
- s.textContent="Data updated "+(age<1?Math.round(age*60)+" min":age.toFixed(1)+" h")+" ago"+(age>3?" (feed looks stale)":"")+". Live factors: "+D.live_factors.join(", ")+".";
+ s.textContent="Data updated "+(age<1?Math.round(age*60)+" min":age.toFixed(1)+" h")+" ago"+(age>3?" (feed looks stale)":"")+". Live currency factors: "+D.live_factors.join(", ")+".";
+ build();inst();
+ set("macro",Object.keys(ML).filter(function(k){return D.macro&&D.macro[k]!=null}).map(function(k){return'<div class="card"><small>'+ML[k]+"</small><b>"+D.macro[k]+"</b></div>"}).join("")||"<p class='sub'>No macro data yet.</p>");
  document.getElementById("rng").textContent="Sum of live factor scores, range −"+mx+" to +"+mx+".";
  set("st",srt.map(function(k){var v=T(k),w=Math.abs(v)/mx*50,c=v>=0?"var(--bull)":"var(--bear)";
   return'<div class="row"><b>'+k+'</b><div class="track"><div class="fill" style="'+(v>=0?"left":"right")+':50%;width:'+w+'%;background:'+c+'"></div></div><span class="num" style="color:'+c+'">'+sg(v)+"</span></div>"}).join(""));
  set("heat","<tr><th>Currency</th>"+F.map(function(f){return"<th>"+f+"</th>"}).join("")+"<th>Total</th></tr>"+srt.map(function(k){
   return"<tr><td>"+k+"</td>"+F.map(function(f){var v=D.currencies[k].scores[f];return v==null?"<td>–</td>":'<td class="c" style="background:'+col(v,2)+'">'+sg(v)+"</td>"}).join("")+'<td class="c" style="background:'+col(T(k),mx)+'">'+sg(T(k))+"</td></tr>"}).join(""));
- var P=[];for(var i=0;i<C.length;i++)for(var j=i+1;j<C.length;j++){var a=C[i],b=C[j],s2=T(a)-T(b);if(s2<0){var t=a;a=b;b=t;s2=-s2}P.push([a,b,s2])}
- P.sort(function(x,y){return y[2]-x[2]});
- set("pairs",P.slice(0,12).map(function(p){return'<div class="pair"><b>'+p[0]+"/"+p[1]+'</b> <small>Long · gap '+p[2]+'</small><div class="bar"><i style="width:'+Math.min(p[2]/(2*mx)*100,100)+'%;background:var(--bull)"></i></div></div>'}).join(""));
  set("cot","<tr><th>Currency</th><th>Net position</th><th>52-week percentile</th><th>Report date</th></tr>"+C.map(function(k){var c=D.cot[k];
   return c?"<tr><td>"+k+"</td><td>"+(c.net>0?"+":"")+c.net.toLocaleString("en-US")+'</td><td><div class="bar"><i style="width:'+c.pct+"%;background:"+(c.pct>=50?"var(--bull)":"var(--bear)")+'"></i></div><small>'+c.pct+"</small></td><td>"+c.date+"</td></tr>":"<tr><td>"+k+"</td><td colspan=3>–</td></tr>"}).join(""));
 }
