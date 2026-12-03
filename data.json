@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:54:35+00:00",
+ "updated": "2026-12-03T01:46:21+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -39,9 +39,9 @@
     "Jobs": -1,
     "COT": -2,
     "Seasonal": 1,
-    "Technical": -1
+    "Technical": 0
    },
-   "total": -3
+   "total": -2
   },
   "GBP": {
    "scores": {
@@ -75,9 +75,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": 2,
-    "Technical": 0
+    "Technical": -1
    },
-   "total": -1
+   "total": -2
   },
   "AUD": {
    "scores": {
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -6.7%, price is -8.2% vs its 50-day average"
+     "note": "20-day move -6.9%, price is -8.4% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -229,7 +229,7 @@
     },
     "Dollar": {
      "score": -2,
-     "note": "Dollar index 1-month move +2.9% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +3.0% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -2,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -10.1%, price is -16.3% vs its 50-day average"
+     "note": "20-day move -9.8%, price is -16.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -260,7 +260,7 @@
     },
     "Dollar": {
      "score": -2,
-     "note": "Dollar index 1-month move +2.9% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +3.0% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -2,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -17.4%, price is -18.0% vs its 50-day average"
+     "note": "20-day move -16.6%, price is -17.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -376,7 +376,7 @@
     },
     "Dollar": {
      "score": -2,
-     "note": "Dollar index 1-month move +2.9%"
+     "note": "Dollar index 1-month move +3.0%"
     }
    },
    "total": -2,
@@ -389,6 +389,6 @@
   "us_cpi_yoy": 4.08,
   "us_unemployment": 4.1,
   "vix": 18.38,
-  "dxy": 104.84
+  "dxy": 104.93
  }
 }
