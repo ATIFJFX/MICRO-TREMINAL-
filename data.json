@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:54:24+00:00",
+ "updated": "2026-12-04T23:54:02+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -13,6 +13,7 @@
   "Rates",
   "Inflation",
   "Growth",
+  "Jobs",
   "COT",
   "Seasonal",
   "Technical"
@@ -23,31 +24,31 @@
     "Rates": 1,
     "Inflation": 1,
     "Growth": 2,
-    "Jobs": null,
+    "Jobs": 1,
     "COT": 1,
     "Seasonal": -2,
     "Technical": 2
    },
-   "total": 5
+   "total": 6
   },
   "EUR": {
    "scores": {
     "Rates": 0,
     "Inflation": -1,
     "Growth": 1,
-    "Jobs": null,
+    "Jobs": -1,
     "COT": -2,
-    "Seasonal": 1,
-    "Technical": 0
+    "Seasonal": 2,
+    "Technical": -1
    },
-   "total": -1
+   "total": -2
   },
   "GBP": {
    "scores": {
     "Rates": 1,
     "Inflation": 2,
     "Growth": 0,
-    "Jobs": null,
+    "Jobs": 0,
     "COT": 2,
     "Seasonal": -1,
     "Technical": 0
@@ -59,60 +60,60 @@
     "Rates": -1,
     "Inflation": 1,
     "Growth": -1,
-    "Jobs": null,
+    "Jobs": 2,
     "COT": 2,
     "Seasonal": -1,
     "Technical": 1
    },
-   "total": 1
+   "total": 3
   },
   "CHF": {
    "scores": {
     "Rates": -2,
     "Inflation": -2,
     "Growth": -1,
-    "Jobs": null,
+    "Jobs": 0,
     "COT": 2,
-    "Seasonal": 2,
-    "Technical": -1
+    "Seasonal": null,
+    "Technical": null
    },
-   "total": -2
+   "total": -3
   },
   "AUD": {
    "scores": {
     "Rates": 2,
     "Inflation": 0,
     "Growth": 0,
-    "Jobs": null,
+    "Jobs": 1,
     "COT": -2,
-    "Seasonal": 0,
+    "Seasonal": 1,
     "Technical": -2
    },
-   "total": -2
+   "total": 0
   },
   "CAD": {
    "scores": {
     "Rates": -1,
     "Inflation": -1,
     "Growth": 1,
-    "Jobs": null,
+    "Jobs": -2,
     "COT": 0,
     "Seasonal": 0,
     "Technical": 1
    },
-   "total": 0
+   "total": -2
   },
   "NZD": {
    "scores": {
     "Rates": 0,
     "Inflation": 0,
     "Growth": -2,
-    "Jobs": null,
+    "Jobs": -1,
     "COT": -2,
     "Seasonal": 1,
     "Technical": -1
    },
-   "total": -4
+   "total": -5
   }
  },
  "cot": {
@@ -188,7 +189,16 @@
    "NZD": "0.5% (2025)",
    "USD": "2.2% (2025)"
   },
-  "Jobs": {}
+  "Jobs": {
+   "AUD": "4.1% jobless (2025)",
+   "CAD": "6.9% jobless (2025)",
+   "CHF": "4.9% jobless (2025)",
+   "EUR": "6.3% jobless (2025)",
+   "GBP": "4.7% jobless (2025)",
+   "JPY": "2.5% jobless (2025)",
+   "NZD": "5.1% jobless (2025)",
+   "USD": "4.2% jobless (2025)"
+  }
  },
  "imf_note": "World Bank yearly figures, newest year available per country (often 1-2 years old, year shown in brackets)",
  "rate_series": {
@@ -350,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -28.5%, price is -35.1% vs its 50-day average"
+     "note": "20-day move -29.5%, price is -36.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
