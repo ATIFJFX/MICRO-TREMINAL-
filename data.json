@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:46:27+00:00",
+ "updated": "2026-12-05T18:49:49+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -31.5%, price is -36.0% vs its 50-day average"
+     "note": "20-day move -33.5%, price is -37.8% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
