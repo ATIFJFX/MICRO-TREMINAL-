@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:50:13+00:00",
+ "updated": "2026-12-05T09:53:58+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -38,8 +38,8 @@
     "Growth": 1,
     "Jobs": -1,
     "COT": -2,
-    "Seasonal": 1,
-    "Technical": 0
+    "Seasonal": 2,
+    "Technical": -1
    },
    "total": -2
   },
@@ -50,10 +50,10 @@
     "Growth": 0,
     "Jobs": 0,
     "COT": 2,
-    "Seasonal": null,
-    "Technical": null
+    "Seasonal": -1,
+    "Technical": 0
    },
-   "total": 5
+   "total": 4
   },
   "JPY": {
    "scores": {
@@ -74,10 +74,10 @@
     "Growth": -1,
     "Jobs": 0,
     "COT": 2,
-    "Seasonal": 2,
-    "Technical": -1
+    "Seasonal": null,
+    "Technical": null
    },
-   "total": -2
+   "total": -3
   },
   "AUD": {
    "scores": {
@@ -86,10 +86,10 @@
     "Growth": 0,
     "Jobs": 1,
     "COT": -2,
-    "Seasonal": 0,
+    "Seasonal": 1,
     "Technical": -2
    },
-   "total": -1
+   "total": 0
   },
   "CAD": {
    "scores": {
@@ -98,10 +98,10 @@
     "Growth": 1,
     "Jobs": -2,
     "COT": 0,
-    "Seasonal": -1,
+    "Seasonal": 0,
     "Technical": 1
    },
-   "total": -3
+   "total": -2
   },
   "NZD": {
    "scores": {
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -30.8%, price is -35.3% vs its 50-day average"
+     "note": "20-day move -32.0%, price is -36.4% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
