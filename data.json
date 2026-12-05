@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:54:02+00:00",
+ "updated": "2026-12-05T01:19:17+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -38,8 +38,8 @@
     "Growth": 1,
     "Jobs": -1,
     "COT": -2,
-    "Seasonal": 2,
-    "Technical": -1
+    "Seasonal": 1,
+    "Technical": 0
    },
    "total": -2
   },
@@ -74,10 +74,10 @@
     "Growth": -1,
     "Jobs": 0,
     "COT": 2,
-    "Seasonal": null,
-    "Technical": null
+    "Seasonal": 2,
+    "Technical": -1
    },
-   "total": -3
+   "total": -2
   },
   "AUD": {
    "scores": {
@@ -86,10 +86,10 @@
     "Growth": 0,
     "Jobs": 1,
     "COT": -2,
-    "Seasonal": 1,
+    "Seasonal": 0,
     "Technical": -2
    },
-   "total": 0
+   "total": -1
   },
   "CAD": {
    "scores": {
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -29.5%, price is -36.0% vs its 50-day average"
+     "note": "20-day move -30.6%, price is -37.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
