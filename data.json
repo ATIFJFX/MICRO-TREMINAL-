@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:52:47+00:00",
+ "updated": "2026-12-06T03:56:49+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -51,9 +51,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": -1,
-    "Technical": 0
+    "Technical": 1
    },
-   "total": 4
+   "total": 5
   },
   "JPY": {
    "scores": {
@@ -98,10 +98,10 @@
     "Growth": 1,
     "Jobs": -2,
     "COT": 0,
-    "Seasonal": 0,
-    "Technical": 1
+    "Seasonal": null,
+    "Technical": null
    },
-   "total": -2
+   "total": -3
   },
   "NZD": {
    "scores": {
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -33.0%, price is -37.3% vs its 50-day average"
+     "note": "20-day move -32.4%, price is -36.8% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
