@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:57:26+00:00",
+ "updated": "2026-12-07T13:18:14+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -6.9%, price is -4.5% vs its 50-day average"
+     "note": "20-day move -7.1%, price is -4.8% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -229,18 +229,18 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.2% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +2.3% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -2,
      "note": "US 10y real yield changed +0.52 pts in ~3 months (falling helps metals)"
     },
     "Fear (VIX)": {
-     "score": 0,
-     "note": "VIX 1-month change +9% (rising fear helps safe havens)"
+     "score": 1,
+     "note": "VIX 1-month change +14% (rising fear helps safe havens)"
     }
    },
-   "total": -5,
+   "total": -4,
    "max": 12
   },
   "XAGUSD (Silver)": {
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -11.8%, price is -12.4% vs its 50-day average"
+     "note": "20-day move -12.5%, price is -13.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -260,18 +260,18 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.2% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +2.3% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -2,
      "note": "US 10y real yield changed +0.52 pts in ~3 months (falling helps metals)"
     },
     "Fear (VIX)": {
-     "score": 0,
-     "note": "VIX 1-month change +9% (rising fear helps safe havens)"
+     "score": 1,
+     "note": "VIX 1-month change +14% (rising fear helps safe havens)"
     }
    },
-   "total": -5,
+   "total": -4,
    "max": 12
   },
   "SPX500": {
@@ -290,15 +290,15 @@
      "note": "Net position -41,410, at the 85th percentile of the last 52 weeks"
     },
     "Volatility (VIX)": {
-     "score": 0,
-     "note": "VIX 1-month change +9% (falling VIX helps stocks)"
+     "score": -1,
+     "note": "VIX 1-month change +14% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": -1,
      "note": "US 10y yield changed +0.30 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": -1,
+   "total": -2,
    "max": 10
   },
   "NAS100": {
@@ -317,15 +317,15 @@
      "note": "Net position +15,761, at the 56th percentile of the last 52 weeks"
     },
     "Volatility (VIX)": {
-     "score": 0,
-     "note": "VIX 1-month change +9% (falling VIX helps stocks)"
+     "score": -1,
+     "note": "VIX 1-month change +14% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": -1,
      "note": "US 10y yield changed +0.30 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": -3,
+   "total": -4,
    "max": 10
   },
   "US30": {
@@ -344,15 +344,15 @@
      "note": "Net position +4,097, at the 54th percentile of the last 52 weeks"
     },
     "Volatility (VIX)": {
-     "score": 0,
-     "note": "VIX 1-month change +9% (falling VIX helps stocks)"
+     "score": -1,
+     "note": "VIX 1-month change +14% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": -1,
      "note": "US 10y yield changed +0.30 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": -2,
+   "total": -3,
    "max": 10
   },
   "BTCUSD": {
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -26.7%, price is -30.5% vs its 50-day average"
+     "note": "20-day move -28.3%, price is -32.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -371,15 +371,15 @@
      "note": "Net position +2,956, at the 81th percentile of the last 52 weeks"
     },
     "Volatility (VIX)": {
-     "score": 0,
-     "note": "VIX 1-month change +9% (risk appetite)"
+     "score": -1,
+     "note": "VIX 1-month change +14% (risk appetite)"
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.2%"
+     "note": "Dollar index 1-month move +2.3%"
     }
    },
-   "total": 1,
+   "total": 0,
    "max": 10
   }
  },
@@ -388,7 +388,7 @@
   "y10": 5.08,
   "us_cpi_yoy": 4.08,
   "us_unemployment": 4.0,
-  "vix": 21.65,
-  "dxy": 104.57
+  "vix": 22.71,
+  "dxy": 104.68
  }
 }
