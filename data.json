@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:54:18+00:00",
+ "updated": "2026-12-07T21:58:19+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -6.6%, price is -4.2% vs its 50-day average"
+     "note": "20-day move -6.7%, price is -4.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -233,11 +233,11 @@
     },
     "Real yields": {
      "score": -2,
-     "note": "US 10y real yield changed +0.52 pts in ~3 months (falling helps metals)"
+     "note": "US 10y real yield changed +0.47 pts in ~3 months (falling helps metals)"
     },
     "Fear (VIX)": {
      "score": 1,
-     "note": "VIX 1-month change +18% (rising fear helps safe havens)"
+     "note": "VIX 1-month change +17% (rising fear helps safe havens)"
     }
    },
    "total": -4,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -12.2%, price is -12.8% vs its 50-day average"
+     "note": "20-day move -12.3%, price is -12.8% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -264,11 +264,11 @@
     },
     "Real yields": {
      "score": -2,
-     "note": "US 10y real yield changed +0.52 pts in ~3 months (falling helps metals)"
+     "note": "US 10y real yield changed +0.47 pts in ~3 months (falling helps metals)"
     },
     "Fear (VIX)": {
      "score": 1,
-     "note": "VIX 1-month change +18% (rising fear helps safe havens)"
+     "note": "VIX 1-month change +17% (rising fear helps safe havens)"
     }
    },
    "total": -4,
@@ -279,7 +279,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -2.1%, price is -4.4% vs its 50-day average"
+     "note": "20-day move -2.1%, price is -4.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -291,11 +291,11 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +18% (falling VIX helps stocks)"
+     "note": "VIX 1-month change +17% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": -1,
-     "note": "US 10y yield changed +0.30 pts in ~3 months (falling helps stocks)"
+     "note": "US 10y yield changed +0.21 pts in ~3 months (falling helps stocks)"
     }
    },
    "total": -2,
@@ -306,7 +306,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -2.0%, price is -7.5% vs its 50-day average"
+     "note": "20-day move -2.0%, price is -7.6% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -318,11 +318,11 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +18% (falling VIX helps stocks)"
+     "note": "VIX 1-month change +17% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": -1,
-     "note": "US 10y yield changed +0.30 pts in ~3 months (falling helps stocks)"
+     "note": "US 10y yield changed +0.21 pts in ~3 months (falling helps stocks)"
     }
    },
    "total": -4,
@@ -345,11 +345,11 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +18% (falling VIX helps stocks)"
+     "note": "VIX 1-month change +17% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": -1,
-     "note": "US 10y yield changed +0.30 pts in ~3 months (falling helps stocks)"
+     "note": "US 10y yield changed +0.21 pts in ~3 months (falling helps stocks)"
     }
    },
    "total": -3,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -26.8%, price is -30.5% vs its 50-day average"
+     "note": "20-day move -26.5%, price is -30.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -372,7 +372,7 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +18% (risk appetite)"
+     "note": "VIX 1-month change +17% (risk appetite)"
     },
     "Dollar": {
      "score": -1,
@@ -384,11 +384,11 @@
   }
  },
  "macro": {
-  "real10": 2.95,
-  "y10": 5.08,
+  "real10": 2.9,
+  "y10": 5.01,
   "us_cpi_yoy": 4.08,
   "us_unemployment": 4.0,
-  "vix": 23.45,
-  "dxy": 104.64
+  "vix": 23.26,
+  "dxy": 104.65
  }
 }
