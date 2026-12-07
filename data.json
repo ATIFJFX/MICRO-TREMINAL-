@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:18:14+00:00",
+ "updated": "2026-12-07T15:03:04+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -203,7 +203,7 @@
  "imf_note": "World Bank yearly figures, newest year available per country (often 1-2 years old, year shown in brackets)",
  "rate_series": {
   "USD": "FEDFUNDS (2026-11-01)",
-  "EUR": "ECBDFR (2026-12-04)",
+  "EUR": "ECBDFR (2026-12-07)",
   "GBP": "IUDSOIA (2026-12-03)",
   "JPY": "IR3TIB01JPM156N (2026-09-01)",
   "CHF": "IR3TIB01CHM156N (2026-10-01)",
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -7.1%, price is -4.8% vs its 50-day average"
+     "note": "20-day move -6.8%, price is -4.4% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -279,7 +279,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -0.8%, price is -3.5% vs its 50-day average"
+     "note": "20-day move -1.8%, price is -4.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -306,7 +306,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move +1.0%, price is -6.3% vs its 50-day average"
+     "note": "20-day move -1.7%, price is -7.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -333,7 +333,7 @@
    "factors": {
     "Momentum": {
      "score": -1,
-     "note": "20-day move -1.5%, price is -1.4% vs its 50-day average"
+     "note": "20-day move -1.0%, price is -1.4% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -28.3%, price is -32.0% vs its 50-day average"
+     "note": "20-day move -27.9%, price is -31.6% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -388,7 +388,7 @@
   "y10": 5.08,
   "us_cpi_yoy": 4.08,
   "us_unemployment": 4.0,
-  "vix": 22.71,
-  "dxy": 104.68
+  "vix": 22.79,
+  "dxy": 104.66
  }
 }
