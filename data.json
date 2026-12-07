@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:58:16+00:00",
+ "updated": "2026-12-07T04:13:15+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -50,10 +50,10 @@
     "Growth": 0,
     "Jobs": 0,
     "COT": 2,
-    "Seasonal": -1,
-    "Technical": 0
+    "Seasonal": null,
+    "Technical": null
    },
-   "total": 4
+   "total": 5
   },
   "JPY": {
    "scores": {
@@ -98,10 +98,10 @@
     "Growth": 1,
     "Jobs": -2,
     "COT": 0,
-    "Seasonal": 0,
+    "Seasonal": -1,
     "Technical": 1
    },
-   "total": -2
+   "total": -3
   },
   "NZD": {
    "scores": {
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -7.0%, price is -4.6% vs its 50-day average"
+     "note": "20-day move -6.9%, price is -4.5% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -229,7 +229,7 @@
     },
     "Dollar": {
      "score": -2,
-     "note": "Dollar index 1-month move +2.7% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +2.6% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -2,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -10.9%, price is -11.5% vs its 50-day average"
+     "note": "20-day move -11.1%, price is -11.7% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -260,7 +260,7 @@
     },
     "Dollar": {
      "score": -2,
-     "note": "Dollar index 1-month move +2.7% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +2.6% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -2,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -27.1%, price is -31.7% vs its 50-day average"
+     "note": "20-day move -27.4%, price is -31.9% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -376,7 +376,7 @@
     },
     "Dollar": {
      "score": -2,
-     "note": "Dollar index 1-month move +2.7%"
+     "note": "Dollar index 1-month move +2.6%"
     }
    },
    "total": 1,
@@ -389,6 +389,6 @@
   "us_cpi_yoy": 4.08,
   "us_unemployment": 4.0,
   "vix": 21.67,
-  "dxy": 105.04
+  "dxy": 104.99
  }
 }
