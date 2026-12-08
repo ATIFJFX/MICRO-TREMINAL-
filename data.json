@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:05:44+00:00",
+ "updated": "2026-12-08T14:20:54+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -203,7 +203,7 @@
  "imf_note": "World Bank yearly figures, newest year available per country (often 1-2 years old, year shown in brackets)",
  "rate_series": {
   "USD": "FEDFUNDS (2026-11-01)",
-  "EUR": "ECBDFR (2026-12-07)",
+  "EUR": "ECBDFR (2026-12-08)",
   "GBP": "IUDSOIA (2026-12-04)",
   "JPY": "IR3TIB01JPM156N (2026-09-01)",
   "CHF": "IR3TIB01CHM156N (2026-10-01)",
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -7.4%, price is -4.0% vs its 50-day average"
+     "note": "20-day move -7.7%, price is -4.2% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -229,7 +229,7 @@
     },
     "Dollar": {
      "score": -2,
-     "note": "Dollar index 1-month move +3.2% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +3.1% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -2,
@@ -237,7 +237,7 @@
     },
     "Fear (VIX)": {
      "score": 1,
-     "note": "VIX 1-month change +14% (rising fear helps safe havens)"
+     "note": "VIX 1-month change +16% (rising fear helps safe havens)"
     }
    },
    "total": -5,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -13.0%, price is -11.7% vs its 50-day average"
+     "note": "20-day move -13.9%, price is -12.6% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -260,7 +260,7 @@
     },
     "Dollar": {
      "score": -2,
-     "note": "Dollar index 1-month move +3.2% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +3.1% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -2,
@@ -268,7 +268,7 @@
     },
     "Fear (VIX)": {
      "score": 1,
-     "note": "VIX 1-month change +14% (rising fear helps safe havens)"
+     "note": "VIX 1-month change +16% (rising fear helps safe havens)"
     }
    },
    "total": -5,
@@ -291,7 +291,7 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +14% (falling VIX helps stocks)"
+     "note": "VIX 1-month change +16% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": -1,
@@ -318,7 +318,7 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +14% (falling VIX helps stocks)"
+     "note": "VIX 1-month change +16% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": -1,
@@ -345,7 +345,7 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +14% (falling VIX helps stocks)"
+     "note": "VIX 1-month change +16% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": -1,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -24.2%, price is -29.6% vs its 50-day average"
+     "note": "20-day move -24.5%, price is -29.8% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -372,11 +372,11 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +14% (risk appetite)"
+     "note": "VIX 1-month change +16% (risk appetite)"
     },
     "Dollar": {
      "score": -2,
-     "note": "Dollar index 1-month move +3.2%"
+     "note": "Dollar index 1-month move +3.1%"
     }
    },
    "total": -1,
@@ -388,7 +388,7 @@
   "y10": 5.01,
   "us_cpi_yoy": 4.08,
   "us_unemployment": 4.0,
-  "vix": 22.22,
-  "dxy": 104.92
+  "vix": 22.63,
+  "dxy": 104.82
  }
 }
