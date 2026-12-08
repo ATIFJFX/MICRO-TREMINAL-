@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:59:09+00:00",
+ "updated": "2026-12-08T20:08:56+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -38,10 +38,10 @@
     "Growth": 1,
     "Jobs": -1,
     "COT": -2,
-    "Seasonal": 1,
-    "Technical": 0
+    "Seasonal": null,
+    "Technical": null
    },
-   "total": -2
+   "total": -3
   },
   "GBP": {
    "scores": {
@@ -86,10 +86,10 @@
     "Growth": 0,
     "Jobs": 1,
     "COT": -2,
-    "Seasonal": 0,
+    "Seasonal": 1,
     "Technical": -2
    },
-   "total": -1
+   "total": 0
   },
   "CAD": {
    "scores": {
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -7.8%, price is -4.3% vs its 50-day average"
+     "note": "20-day move -8.0%, price is -4.5% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -13.9%, price is -12.6% vs its 50-day average"
+     "note": "20-day move -13.7%, price is -12.4% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -279,7 +279,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -4.0%, price is -3.9% vs its 50-day average"
+     "note": "20-day move -3.8%, price is -3.7% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -306,7 +306,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -4.6%, price is -6.7% vs its 50-day average"
+     "note": "20-day move -4.3%, price is -6.5% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -333,7 +333,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -3.5%, price is -1.7% vs its 50-day average"
+     "note": "20-day move -3.1%, price is -1.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -24.5%, price is -29.8% vs its 50-day average"
+     "note": "20-day move -24.2%, price is -29.5% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -388,7 +388,7 @@
   "y10": 5.01,
   "us_cpi_yoy": 4.08,
   "us_unemployment": 4.0,
-  "vix": 21.8,
-  "dxy": 104.74
+  "vix": 21.75,
+  "dxy": 104.73
  }
 }
