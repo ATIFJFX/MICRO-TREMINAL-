@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:01:40+00:00",
+ "updated": "2026-12-09T02:22:29+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -39,9 +39,9 @@
     "Jobs": -1,
     "COT": -2,
     "Seasonal": 1,
-    "Technical": 0
+    "Technical": -1
    },
-   "total": -2
+   "total": -3
   },
   "GBP": {
    "scores": {
@@ -75,9 +75,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": 2,
-    "Technical": -1
+    "Technical": -2
    },
-   "total": -2
+   "total": -3
   },
   "AUD": {
    "scores": {
@@ -86,10 +86,10 @@
     "Growth": 0,
     "Jobs": 1,
     "COT": -2,
-    "Seasonal": 0,
-    "Technical": -2
+    "Seasonal": null,
+    "Technical": null
    },
-   "total": -1
+   "total": 1
   },
   "CAD": {
    "scores": {
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -8.2%, price is -4.7% vs its 50-day average"
+     "note": "20-day move -8.3%, price is -4.9% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -229,7 +229,7 @@
     },
     "Dollar": {
      "score": -2,
-     "note": "Dollar index 1-month move +3.1% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +3.0% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -2,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -14.5%, price is -13.2% vs its 50-day average"
+     "note": "20-day move -14.3%, price is -13.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -260,7 +260,7 @@
     },
     "Dollar": {
      "score": -2,
-     "note": "Dollar index 1-month move +3.1% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +3.0% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -2,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -24.8%, price is -30.1% vs its 50-day average"
+     "note": "20-day move -24.7%, price is -30.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -376,7 +376,7 @@
     },
     "Dollar": {
      "score": -2,
-     "note": "Dollar index 1-month move +3.1%"
+     "note": "Dollar index 1-month move +3.0%"
     }
    },
    "total": -1,
@@ -389,6 +389,6 @@
   "us_cpi_yoy": 4.08,
   "us_unemployment": 4.0,
   "vix": 21.83,
-  "dxy": 104.75
+  "dxy": 104.74
  }
 }
