@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:45:14+00:00",
+ "updated": "2026-12-10T15:44:35+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -5.0%, price is -3.8% vs its 50-day average"
+     "note": "20-day move -6.1%, price is -4.9% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -229,7 +229,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.0% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +2.4% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -2,
@@ -237,7 +237,7 @@
     },
     "Fear (VIX)": {
      "score": 1,
-     "note": "VIX 1-month change +13% (rising fear helps safe havens)"
+     "note": "VIX 1-month change +22% (rising fear helps safe havens)"
     }
    },
    "total": -4,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -12.0%, price is -10.8% vs its 50-day average"
+     "note": "20-day move -14.5%, price is -13.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -260,7 +260,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.0% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +2.4% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -2,
@@ -268,7 +268,7 @@
     },
     "Fear (VIX)": {
      "score": 1,
-     "note": "VIX 1-month change +13% (rising fear helps safe havens)"
+     "note": "VIX 1-month change +22% (rising fear helps safe havens)"
     }
    },
    "total": -4,
@@ -279,7 +279,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -3.5%, price is -3.7% vs its 50-day average"
+     "note": "20-day move -6.0%, price is -4.8% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -291,7 +291,7 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +13% (falling VIX helps stocks)"
+     "note": "VIX 1-month change +22% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
@@ -306,7 +306,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -3.2%, price is -5.7% vs its 50-day average"
+     "note": "20-day move -6.6%, price is -6.7% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -318,7 +318,7 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +13% (falling VIX helps stocks)"
+     "note": "VIX 1-month change +22% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
@@ -333,7 +333,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -2.9%, price is -1.4% vs its 50-day average"
+     "note": "20-day move -5.1%, price is -3.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -345,7 +345,7 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +13% (falling VIX helps stocks)"
+     "note": "VIX 1-month change +22% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -18.2%, price is -27.6% vs its 50-day average"
+     "note": "20-day move -19.0%, price is -28.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -372,11 +372,11 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +13% (risk appetite)"
+     "note": "VIX 1-month change +22% (risk appetite)"
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.0%"
+     "note": "Dollar index 1-month move +2.4%"
     }
    },
    "total": 0,
@@ -386,9 +386,9 @@
  "macro": {
   "real10": 2.88,
   "y10": 5.01,
-  "us_cpi_yoy": 4.08,
+  "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
-  "vix": 21.04,
-  "dxy": 104.97
+  "vix": 22.85,
+  "dxy": 105.42
  }
 }
