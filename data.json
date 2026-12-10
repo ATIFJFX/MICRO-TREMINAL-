@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:54:08+00:00",
+ "updated": "2026-12-10T04:47:25+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -38,10 +38,10 @@
     "Growth": 1,
     "Jobs": -1,
     "COT": -2,
-    "Seasonal": null,
-    "Technical": null
+    "Seasonal": 1,
+    "Technical": 0
    },
-   "total": -3
+   "total": -2
   },
   "GBP": {
    "scores": {
@@ -86,10 +86,10 @@
     "Growth": 0,
     "Jobs": 1,
     "COT": -2,
-    "Seasonal": 1,
+    "Seasonal": 0,
     "Technical": -2
    },
-   "total": 0
+   "total": -1
   },
   "CAD": {
    "scores": {
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -5.8%, price is -4.1% vs its 50-day average"
+     "note": "20-day move -5.5%, price is -3.7% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -11.2%, price is -11.8% vs its 50-day average"
+     "note": "20-day move -10.5%, price is -11.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -21.1%, price is -27.2% vs its 50-day average"
+     "note": "20-day move -21.0%, price is -27.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
