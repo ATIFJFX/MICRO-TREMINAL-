@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:26:21+00:00",
+ "updated": "2026-12-12T05:21:56+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -3.4%, price is -4.7% vs its 50-day average"
+     "note": "20-day move -3.6%, price is -5.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -237,7 +237,7 @@
     },
     "Fear (VIX)": {
      "score": 1,
-     "note": "VIX 1-month change +24% (rising fear helps safe havens)"
+     "note": "VIX 1-month change +20% (rising fear helps safe havens)"
     }
    },
    "total": -2,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -12.2%, price is -13.6% vs its 50-day average"
+     "note": "20-day move -13.4%, price is -14.8% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -268,7 +268,7 @@
     },
     "Fear (VIX)": {
      "score": 1,
-     "note": "VIX 1-month change +24% (rising fear helps safe havens)"
+     "note": "VIX 1-month change +20% (rising fear helps safe havens)"
     }
    },
    "total": -3,
@@ -291,7 +291,7 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +24% (falling VIX helps stocks)"
+     "note": "VIX 1-month change +20% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
@@ -318,7 +318,7 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +24% (falling VIX helps stocks)"
+     "note": "VIX 1-month change +20% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
@@ -345,7 +345,7 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +24% (falling VIX helps stocks)"
+     "note": "VIX 1-month change +20% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -21.1%, price is -27.8% vs its 50-day average"
+     "note": "20-day move -21.0%, price is -27.7% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -372,7 +372,7 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +24% (risk appetite)"
+     "note": "VIX 1-month change +20% (risk appetite)"
     },
     "Dollar": {
      "score": -1,
@@ -389,6 +389,6 @@
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
   "vix": 23.25,
-  "dxy": 105.49
+  "dxy": 105.51
  }
 }
