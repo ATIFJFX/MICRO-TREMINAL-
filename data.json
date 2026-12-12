@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:29:58+00:00",
+ "updated": "2026-12-12T03:26:21+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -39,9 +39,9 @@
     "Jobs": -1,
     "COT": -2,
     "Seasonal": 1,
-    "Technical": -1
+    "Technical": 0
    },
-   "total": -3
+   "total": -2
   },
   "GBP": {
    "scores": {
@@ -75,9 +75,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": 2,
-    "Technical": -2
+    "Technical": -1
    },
-   "total": -3
+   "total": -2
   },
   "AUD": {
    "scores": {
@@ -86,10 +86,10 @@
     "Growth": 0,
     "Jobs": 1,
     "COT": -2,
-    "Seasonal": null,
-    "Technical": null
+    "Seasonal": 0,
+    "Technical": -2
    },
-   "total": 1
+   "total": -1
   },
   "CAD": {
    "scores": {
@@ -237,7 +237,7 @@
     },
     "Fear (VIX)": {
      "score": 1,
-     "note": "VIX 1-month change +20% (rising fear helps safe havens)"
+     "note": "VIX 1-month change +24% (rising fear helps safe havens)"
     }
    },
    "total": -2,
@@ -268,7 +268,7 @@
     },
     "Fear (VIX)": {
      "score": 1,
-     "note": "VIX 1-month change +20% (rising fear helps safe havens)"
+     "note": "VIX 1-month change +24% (rising fear helps safe havens)"
     }
    },
    "total": -3,
@@ -291,7 +291,7 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +20% (falling VIX helps stocks)"
+     "note": "VIX 1-month change +24% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
@@ -318,7 +318,7 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +20% (falling VIX helps stocks)"
+     "note": "VIX 1-month change +24% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
@@ -345,7 +345,7 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +20% (falling VIX helps stocks)"
+     "note": "VIX 1-month change +24% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
@@ -372,7 +372,7 @@
     },
     "Volatility (VIX)": {
      "score": -1,
-     "note": "VIX 1-month change +20% (risk appetite)"
+     "note": "VIX 1-month change +24% (risk appetite)"
     },
     "Dollar": {
      "score": -1,
