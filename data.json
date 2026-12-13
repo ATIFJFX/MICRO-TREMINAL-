@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:18:21+00:00",
+ "updated": "2026-12-13T13:15:44+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -50,10 +50,10 @@
     "Growth": 0,
     "Jobs": 0,
     "COT": 2,
-    "Seasonal": null,
-    "Technical": null
+    "Seasonal": -1,
+    "Technical": 0
    },
-   "total": 5
+   "total": 4
   },
   "JPY": {
    "scores": {
@@ -98,10 +98,10 @@
     "Growth": 1,
     "Jobs": -2,
     "COT": -1,
-    "Seasonal": -1,
+    "Seasonal": 0,
     "Technical": 1
    },
-   "total": -4
+   "total": -3
   },
   "NZD": {
    "scores": {
