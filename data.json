@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:01:40+00:00",
+ "updated": "2026-12-14T23:27:56+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -39,9 +39,9 @@
     "Jobs": -1,
     "COT": -2,
     "Seasonal": 1,
-    "Technical": 0
+    "Technical": 1
    },
-   "total": -2
+   "total": -1
   },
   "GBP": {
    "scores": {
@@ -62,8 +62,8 @@
     "Growth": -1,
     "Jobs": 2,
     "COT": 1,
-    "Seasonal": -1,
-    "Technical": 1
+    "Seasonal": null,
+    "Technical": null
    },
    "total": 2
   },
@@ -98,10 +98,10 @@
     "Growth": 1,
     "Jobs": -2,
     "COT": -1,
-    "Seasonal": 0,
+    "Seasonal": -1,
     "Technical": 1
    },
-   "total": -3
+   "total": -4
   },
   "NZD": {
    "scores": {
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -5.2%, price is -6.2% vs its 50-day average"
+     "note": "20-day move -5.2%, price is -6.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -14.3%, price is -16.7% vs its 50-day average"
+     "note": "20-day move -14.4%, price is -16.8% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -22.4%, price is -27.2% vs its 50-day average"
+     "note": "20-day move -23.7%, price is -28.4% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
