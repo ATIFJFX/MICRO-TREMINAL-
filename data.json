@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:36:20+00:00",
+ "updated": "2026-12-17T12:47:20+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -39,9 +39,9 @@
     "Jobs": -1,
     "COT": -1,
     "Seasonal": 1,
-    "Technical": 1
+    "Technical": 0
    },
-   "total": -1
+   "total": -2
   },
   "GBP": {
    "scores": {
@@ -98,10 +98,10 @@
     "Growth": 1,
     "Jobs": -2,
     "COT": -1,
-    "Seasonal": null,
-    "Technical": null
+    "Seasonal": 0,
+    "Technical": 1
    },
-   "total": -3
+   "total": -2
   },
   "NZD": {
    "scores": {
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -1.3%, price is -5.4% vs its 50-day average"
+     "note": "20-day move -1.0%, price is -5.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -3.8%, price is -12.3% vs its 50-day average"
+     "note": "20-day move -2.8%, price is -11.4% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -23.7%, price is -25.7% vs its 50-day average"
+     "note": "20-day move -23.8%, price is -25.8% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -388,7 +388,7 @@
   "y10": 4.84,
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
-  "vix": 22.04,
-  "dxy": 106.28
+  "vix": 21.99,
+  "dxy": 106.25
  }
 }
