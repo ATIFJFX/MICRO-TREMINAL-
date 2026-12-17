@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:36:20+00:00",
+ "updated": "2026-12-17T22:34:59+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -13,7 +13,6 @@
   "Rates",
   "Inflation",
   "Growth",
-  "Jobs",
   "COT",
   "Seasonal",
   "Technical"
@@ -24,22 +23,22 @@
     "Rates": 1,
     "Inflation": 1,
     "Growth": 2,
-    "Jobs": 1,
+    "Jobs": null,
     "COT": 2,
     "Seasonal": -2,
     "Technical": 2
    },
-   "total": 7
+   "total": 6
   },
   "EUR": {
    "scores": {
     "Rates": -1,
     "Inflation": -1,
     "Growth": -1,
-    "Jobs": -1,
+    "Jobs": null,
     "COT": -1,
     "Seasonal": 1,
-    "Technical": 1
+    "Technical": 0
    },
    "total": -3
   },
@@ -48,7 +47,7 @@
     "Rates": 1,
     "Inflation": 2,
     "Growth": 0,
-    "Jobs": 0,
+    "Jobs": null,
     "COT": 2,
     "Seasonal": -1,
     "Technical": 0
@@ -60,19 +59,19 @@
     "Rates": -1,
     "Inflation": 1,
     "Growth": -1,
-    "Jobs": 2,
+    "Jobs": null,
     "COT": 1,
     "Seasonal": -1,
     "Technical": 1
    },
-   "total": 2
+   "total": 0
   },
   "CHF": {
    "scores": {
     "Rates": -2,
     "Inflation": -2,
     "Growth": 0,
-    "Jobs": 0,
+    "Jobs": null,
     "COT": 1,
     "Seasonal": 2,
     "Technical": -1
@@ -84,36 +83,36 @@
     "Rates": 2,
     "Inflation": 0,
     "Growth": 1,
-    "Jobs": 1,
+    "Jobs": null,
     "COT": -1,
     "Seasonal": 0,
     "Technical": -2
    },
-   "total": 1
+   "total": 0
   },
   "CAD": {
    "scores": {
     "Rates": 0,
     "Inflation": -1,
     "Growth": 1,
-    "Jobs": -2,
+    "Jobs": null,
     "COT": -1,
-    "Seasonal": null,
-    "Technical": null
+    "Seasonal": 0,
+    "Technical": 1
    },
-   "total": -3
+   "total": 0
   },
   "NZD": {
    "scores": {
     "Rates": 0,
     "Inflation": 0,
     "Growth": -2,
-    "Jobs": -1,
+    "Jobs": null,
     "COT": 0,
     "Seasonal": 1,
     "Technical": -1
    },
-   "total": -3
+   "total": -2
   }
  },
  "cot": {
@@ -189,16 +188,7 @@
    "NZD": "0.5% (2025)",
    "USD": "2.2% (2025)"
   },
-  "Jobs": {
-   "AUD": "4.1% jobless (2025)",
-   "CAD": "6.9% jobless (2025)",
-   "CHF": "4.9% jobless (2025)",
-   "EUR": "6.3% jobless (2025)",
-   "GBP": "4.7% jobless (2025)",
-   "JPY": "2.5% jobless (2025)",
-   "NZD": "5.1% jobless (2025)",
-   "USD": "4.2% jobless (2025)"
-  }
+  "Jobs": {}
  },
  "imf_note": "World Bank yearly figures, newest year available per country (often 1-2 years old, year shown in brackets)",
  "rate_series": {
@@ -217,7 +207,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -0.6%, price is -4.7% vs its 50-day average"
+     "note": "20-day move -0.7%, price is -4.8% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -229,7 +219,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.1% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +2.2% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -1,
@@ -248,7 +238,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -2.9%, price is -11.5% vs its 50-day average"
+     "note": "20-day move -3.1%, price is -11.7% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -260,7 +250,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.1% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +2.2% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -1,
@@ -360,7 +350,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -23.3%, price is -25.3% vs its 50-day average"
+     "note": "20-day move -23.8%, price is -25.8% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -376,7 +366,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.1%"
+     "note": "Dollar index 1-month move +2.2%"
     }
    },
    "total": -1,
@@ -389,6 +379,6 @@
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
   "vix": 20.38,
-  "dxy": 106.06
+  "dxy": 106.09
  }
 }
