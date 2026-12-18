@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:42:35+00:00",
+ "updated": "2026-12-18T20:32:59+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -73,11 +73,11 @@
     "Inflation": -2,
     "Growth": 0,
     "Jobs": 0,
-    "COT": 1,
+    "COT": 2,
     "Seasonal": 2,
     "Technical": -1
    },
-   "total": -2
+   "total": -1
   },
   "AUD": {
    "scores": {
@@ -118,44 +118,44 @@
  },
  "cot": {
   "USD": {
-   "net": 17502,
-   "pct": 90,
-   "date": "2026-12-14"
+   "net": 17617,
+   "pct": 92,
+   "date": "2026-12-16"
   },
   "EUR": {
-   "net": -75755,
+   "net": -80294,
    "pct": 21,
-   "date": "2026-12-14"
+   "date": "2026-12-16"
   },
   "GBP": {
-   "net": -13380,
-   "pct": 98,
-   "date": "2026-12-14"
+   "net": -10105,
+   "pct": 100,
+   "date": "2026-12-16"
   },
   "JPY": {
-   "net": 14778,
-   "pct": 75,
-   "date": "2026-12-14"
+   "net": 4824,
+   "pct": 63,
+   "date": "2026-12-16"
   },
   "CHF": {
-   "net": -23708,
-   "pct": 79,
-   "date": "2026-12-14"
+   "net": -20840,
+   "pct": 83,
+   "date": "2026-12-16"
   },
   "AUD": {
-   "net": -78962,
+   "net": -88451,
    "pct": 21,
-   "date": "2026-12-14"
+   "date": "2026-12-16"
   },
   "CAD": {
-   "net": -122048,
+   "net": -126089,
    "pct": 21,
-   "date": "2026-12-14"
+   "date": "2026-12-16"
   },
   "NZD": {
-   "net": -46273,
-   "pct": 42,
-   "date": "2026-12-14"
+   "net": -45911,
+   "pct": 44,
+   "date": "2026-12-16"
   }
  },
  "factor_vals": {
@@ -224,8 +224,8 @@
      "note": "Average December return in past years: +2.7%"
     },
     "COT (big speculators)": {
-     "score": -1,
-     "note": "Net position +167,713, at the 38th percentile of the last 52 weeks"
+     "score": 0,
+     "note": "Net position +168,557, at the 42th percentile of the last 52 weeks"
     },
     "Dollar": {
      "score": -1,
@@ -237,10 +237,10 @@
     },
     "Fear (VIX)": {
      "score": -2,
-     "note": "VIX 1-month change -50% (rising fear helps safe havens)"
+     "note": "VIX 1-month change -51% (rising fear helps safe havens)"
     }
    },
-   "total": -5,
+   "total": -4,
    "max": 12
   },
   "XAGUSD (Silver)": {
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -3.0%, price is -12.3% vs its 50-day average"
+     "note": "20-day move -2.9%, price is -12.2% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -256,7 +256,7 @@
     },
     "COT (big speculators)": {
      "score": -2,
-     "note": "Net position +13,905, at the 4th percentile of the last 52 weeks"
+     "note": "Net position +13,527, at the 4th percentile of the last 52 weeks"
     },
     "Dollar": {
      "score": -1,
@@ -268,7 +268,7 @@
     },
     "Fear (VIX)": {
      "score": -2,
-     "note": "VIX 1-month change -50% (rising fear helps safe havens)"
+     "note": "VIX 1-month change -51% (rising fear helps safe havens)"
     }
    },
    "total": -6,
@@ -286,19 +286,19 @@
      "note": "Average December return in past years: +0.1%"
     },
     "COT (big speculators)": {
-     "score": 2,
-     "note": "Net position -37,585, at the 88th percentile of the last 52 weeks"
+     "score": 1,
+     "note": "Net position -46,234, at the 75th percentile of the last 52 weeks"
     },
     "Volatility (VIX)": {
      "score": 2,
-     "note": "VIX 1-month change -50% (falling VIX helps stocks)"
+     "note": "VIX 1-month change -51% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
      "note": "US 10y yield changed -0.11 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": 4,
+   "total": 3,
    "max": 10
   },
   "NAS100": {
@@ -313,19 +313,19 @@
      "note": "Average December return in past years: -0.1%"
     },
     "COT (big speculators)": {
-     "score": 0,
-     "note": "Net position +17,431, at the 58th percentile of the last 52 weeks"
+     "score": 1,
+     "note": "Net position +22,343, at the 65th percentile of the last 52 weeks"
     },
     "Volatility (VIX)": {
      "score": 2,
-     "note": "VIX 1-month change -50% (falling VIX helps stocks)"
+     "note": "VIX 1-month change -51% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
      "note": "US 10y yield changed -0.11 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": 4,
+   "total": 5,
    "max": 10
   },
   "US30": {
@@ -341,11 +341,11 @@
     },
     "COT (big speculators)": {
      "score": 0,
-     "note": "Net position +2,153, at the 46th percentile of the last 52 weeks"
+     "note": "Net position +2,631, at the 48th percentile of the last 52 weeks"
     },
     "Volatility (VIX)": {
      "score": 2,
-     "note": "VIX 1-month change -50% (falling VIX helps stocks)"
+     "note": "VIX 1-month change -51% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -22.9%, price is -24.8% vs its 50-day average"
+     "note": "20-day move -23.1%, price is -25.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -368,11 +368,11 @@
     },
     "COT (big speculators)": {
      "score": -2,
-     "note": "Net position +236, at the 12th percentile of the last 52 weeks"
+     "note": "Net position -1,075, at the 2th percentile of the last 52 weeks"
     },
     "Volatility (VIX)": {
      "score": 2,
-     "note": "VIX 1-month change -50% (risk appetite)"
+     "note": "VIX 1-month change -51% (risk appetite)"
     },
     "Dollar": {
      "score": -1,
@@ -388,7 +388,7 @@
   "y10": 4.9,
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
-  "vix": 17.78,
-  "dxy": 106.28
+  "vix": 17.44,
+  "dxy": 106.31
  }
 }
