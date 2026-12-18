@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:40:56+00:00",
+ "updated": "2026-12-18T06:53:11+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -229,7 +229,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.0% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +1.9% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -1,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -3.3%, price is -12.6% vs its 50-day average"
+     "note": "20-day move -3.2%, price is -12.5% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -260,7 +260,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.0% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +1.9% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -1,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -25.2%, price is -27.1% vs its 50-day average"
+     "note": "20-day move -25.1%, price is -27.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -376,7 +376,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.0%"
+     "note": "Dollar index 1-month move +1.9%"
     }
    },
    "total": -1,
@@ -389,6 +389,6 @@
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
   "vix": 20.38,
-  "dxy": 105.93
+  "dxy": 105.89
  }
 }
