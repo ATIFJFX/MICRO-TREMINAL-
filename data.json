@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:41:12+00:00",
+ "updated": "2026-12-18T11:37:07+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -204,7 +204,7 @@
  "rate_series": {
   "USD": "FEDFUNDS (2026-11-01)",
   "EUR": "ECBDFR (2026-12-17)",
-  "GBP": "IUDSOIA (2026-12-15)",
+  "GBP": "IUDSOIA (2026-12-16)",
   "JPY": "IR3TIB01JPM156N (2026-11-01)",
   "CHF": "IR3TIB01CHM156N (2026-11-01)",
   "AUD": "IR3TIB01AUM156N (2026-11-01)",
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -0.6%, price is -5.9% vs its 50-day average"
+     "note": "20-day move -0.5%, price is -5.8% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -3.6%, price is -12.9% vs its 50-day average"
+     "note": "20-day move -3.5%, price is -12.8% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -25.2%, price is -27.0% vs its 50-day average"
+     "note": "20-day move -25.1%, price is -26.9% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -388,7 +388,7 @@
   "y10": 4.9,
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
-  "vix": 20.85,
-  "dxy": 106.08
+  "vix": 20.84,
+  "dxy": 106.11
  }
 }
