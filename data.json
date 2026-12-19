@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:41:57+00:00",
+ "updated": "2026-12-19T03:38:33+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -38,10 +38,10 @@
     "Growth": -1,
     "Jobs": -1,
     "COT": -1,
-    "Seasonal": 1,
-    "Technical": 0
+    "Seasonal": null,
+    "Technical": null
    },
-   "total": -4
+   "total": -5
   },
   "GBP": {
    "scores": {
@@ -86,10 +86,10 @@
     "Growth": 1,
     "Jobs": 1,
     "COT": -1,
-    "Seasonal": 0,
+    "Seasonal": 1,
     "Technical": -2
    },
-   "total": 1
+   "total": 2
   },
   "CAD": {
    "scores": {
@@ -237,7 +237,7 @@
     },
     "Fear (VIX)": {
      "score": -2,
-     "note": "VIX 1-month change -52% (rising fear helps safe havens)"
+     "note": "VIX 1-month change -39% (rising fear helps safe havens)"
     }
    },
    "total": -4,
@@ -268,7 +268,7 @@
     },
     "Fear (VIX)": {
      "score": -2,
-     "note": "VIX 1-month change -52% (rising fear helps safe havens)"
+     "note": "VIX 1-month change -39% (rising fear helps safe havens)"
     }
    },
    "total": -6,
@@ -291,7 +291,7 @@
     },
     "Volatility (VIX)": {
      "score": 2,
-     "note": "VIX 1-month change -52% (falling VIX helps stocks)"
+     "note": "VIX 1-month change -39% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
@@ -318,7 +318,7 @@
     },
     "Volatility (VIX)": {
      "score": 2,
-     "note": "VIX 1-month change -52% (falling VIX helps stocks)"
+     "note": "VIX 1-month change -39% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
@@ -345,7 +345,7 @@
     },
     "Volatility (VIX)": {
      "score": 2,
-     "note": "VIX 1-month change -52% (falling VIX helps stocks)"
+     "note": "VIX 1-month change -39% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -21.0%, price is -22.9% vs its 50-day average"
+     "note": "20-day move -21.1%, price is -23.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -372,7 +372,7 @@
     },
     "Volatility (VIX)": {
      "score": 2,
-     "note": "VIX 1-month change -52% (risk appetite)"
+     "note": "VIX 1-month change -39% (risk appetite)"
     },
     "Dollar": {
      "score": -1,
