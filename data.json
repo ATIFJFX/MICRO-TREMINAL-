@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:30:31+00:00",
+ "updated": "2026-12-19T21:28:09+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -38,10 +38,10 @@
     "Growth": -1,
     "Jobs": -1,
     "COT": -1,
-    "Seasonal": 2,
+    "Seasonal": 1,
     "Technical": -1
    },
-   "total": -4
+   "total": -5
   },
   "GBP": {
    "scores": {
@@ -51,9 +51,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": -1,
-    "Technical": -1
+    "Technical": 0
    },
-   "total": 3
+   "total": 4
   },
   "JPY": {
    "scores": {
@@ -74,10 +74,10 @@
     "Growth": 0,
     "Jobs": 0,
     "COT": 2,
-    "Seasonal": null,
-    "Technical": null
+    "Seasonal": 2,
+    "Technical": -1
    },
-   "total": -2
+   "total": -1
   },
   "AUD": {
    "scores": {
@@ -86,10 +86,10 @@
     "Growth": 1,
     "Jobs": 1,
     "COT": -1,
-    "Seasonal": 1,
+    "Seasonal": 0,
     "Technical": -2
    },
-   "total": 2
+   "total": 1
   },
   "CAD": {
    "scores": {
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -21.7%, price is -22.0% vs its 50-day average"
+     "note": "20-day move -21.3%, price is -21.7% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
