@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:35:55+00:00",
+ "updated": "2026-12-19T10:30:25+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -50,10 +50,10 @@
     "Growth": 0,
     "Jobs": 0,
     "COT": 2,
-    "Seasonal": -1,
-    "Technical": 0
+    "Seasonal": null,
+    "Technical": null
    },
-   "total": 4
+   "total": 5
   },
   "JPY": {
    "scores": {
@@ -62,8 +62,8 @@
     "Growth": -1,
     "Jobs": 2,
     "COT": 1,
-    "Seasonal": null,
-    "Technical": null
+    "Seasonal": -1,
+    "Technical": 1
    },
    "total": 2
   },
@@ -111,9 +111,9 @@
     "Jobs": -1,
     "COT": 0,
     "Seasonal": 1,
-    "Technical": 1
+    "Technical": 0
    },
-   "total": -1
+   "total": -2
   }
  },
  "cot": {
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -21.7%, price is -22.0% vs its 50-day average"
+     "note": "20-day move -21.7%, price is -22.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
