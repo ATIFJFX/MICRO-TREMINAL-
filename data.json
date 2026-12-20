@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:45:15+00:00",
+ "updated": "2026-12-20T22:43:06+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -51,9 +51,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": -1,
-    "Technical": 0
+    "Technical": -1
    },
-   "total": 4
+   "total": 3
   },
   "JPY": {
    "scores": {
@@ -75,9 +75,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": 2,
-    "Technical": -1
+    "Technical": -2
    },
-   "total": -1
+   "total": -2
   },
   "AUD": {
    "scores": {
@@ -86,10 +86,10 @@
     "Growth": 1,
     "Jobs": 1,
     "COT": -1,
-    "Seasonal": 0,
-    "Technical": -2
+    "Seasonal": null,
+    "Technical": null
    },
-   "total": 1
+   "total": 3
   },
   "CAD": {
    "scores": {
@@ -228,8 +228,8 @@
      "note": "Net position +168,557, at the 42th percentile of the last 52 weeks"
     },
     "Dollar": {
-     "score": -1,
-     "note": "Dollar index 1-month move +2.3% (weaker dollar helps metals)"
+     "score": -2,
+     "note": "Dollar index 1-month move +2.5% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -1,
@@ -240,7 +240,7 @@
      "note": "VIX 1-month change -52% (rising fear helps safe havens)"
     }
    },
-   "total": -4,
+   "total": -5,
    "max": 12
   },
   "XAGUSD (Silver)": {
@@ -259,8 +259,8 @@
      "note": "Net position +13,527, at the 4th percentile of the last 52 weeks"
     },
     "Dollar": {
-     "score": -1,
-     "note": "Dollar index 1-month move +2.3% (weaker dollar helps metals)"
+     "score": -2,
+     "note": "Dollar index 1-month move +2.5% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -1,
@@ -271,7 +271,7 @@
      "note": "VIX 1-month change -52% (rising fear helps safe havens)"
     }
    },
-   "total": -6,
+   "total": -7,
    "max": 12
   },
   "SPX500": {
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -22.3%, price is -22.3% vs its 50-day average"
+     "note": "20-day move -22.5%, price is -22.6% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -375,11 +375,11 @@
      "note": "VIX 1-month change -52% (risk appetite)"
     },
     "Dollar": {
-     "score": -1,
-     "note": "Dollar index 1-month move +2.3%"
+     "score": -2,
+     "note": "Dollar index 1-month move +2.5%"
     }
    },
-   "total": -1,
+   "total": -2,
    "max": 10
   }
  },
@@ -389,6 +389,6 @@
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
   "vix": 17.39,
-  "dxy": 106.29
+  "dxy": 106.44
  }
 }
