@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:38:17+00:00",
+ "updated": "2026-12-21T21:38:23+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -39,9 +39,9 @@
     "Jobs": -1,
     "COT": -1,
     "Seasonal": 1,
-    "Technical": 0
+    "Technical": -1
    },
-   "total": -4
+   "total": -5
   },
   "GBP": {
    "scores": {
@@ -75,9 +75,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": 2,
-    "Technical": -1
+    "Technical": -2
    },
-   "total": -1
+   "total": -2
   },
   "AUD": {
    "scores": {
@@ -86,10 +86,10 @@
     "Growth": 1,
     "Jobs": 1,
     "COT": -1,
-    "Seasonal": 0,
-    "Technical": -2
+    "Seasonal": null,
+    "Technical": null
    },
-   "total": 1
+   "total": 3
   },
   "CAD": {
    "scores": {
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -1,
-     "note": "20-day move +3.3%, price is -6.5% vs its 50-day average"
+     "note": "20-day move +3.4%, price is -6.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -233,7 +233,7 @@
     },
     "Real yields": {
      "score": -1,
-     "note": "US 10y real yield changed +0.24 pts in ~3 months (falling helps metals)"
+     "note": "US 10y real yield changed +0.21 pts in ~3 months (falling helps metals)"
     },
     "Fear (VIX)": {
      "score": -2,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move +2.7%, price is -13.4% vs its 50-day average"
+     "note": "20-day move +2.9%, price is -13.2% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -264,7 +264,7 @@
     },
     "Real yields": {
      "score": -1,
-     "note": "US 10y real yield changed +0.24 pts in ~3 months (falling helps metals)"
+     "note": "US 10y real yield changed +0.21 pts in ~3 months (falling helps metals)"
     },
     "Fear (VIX)": {
      "score": -2,
@@ -279,7 +279,7 @@
    "factors": {
     "Momentum": {
      "score": 2,
-     "note": "20-day move +6.2%, price is -1.2% vs its 50-day average"
+     "note": "20-day move +6.3%, price is -1.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -295,7 +295,7 @@
     },
     "Bond yields": {
      "score": 0,
-     "note": "US 10y yield changed +0.03 pts in ~3 months (falling helps stocks)"
+     "note": "US 10y yield changed +0.02 pts in ~3 months (falling helps stocks)"
     }
    },
    "total": 5,
@@ -306,7 +306,7 @@
    "factors": {
     "Momentum": {
      "score": 2,
-     "note": "20-day move +11.1%, price is +0.0% vs its 50-day average"
+     "note": "20-day move +11.5%, price is +0.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -322,7 +322,7 @@
     },
     "Bond yields": {
      "score": 0,
-     "note": "US 10y yield changed +0.03 pts in ~3 months (falling helps stocks)"
+     "note": "US 10y yield changed +0.02 pts in ~3 months (falling helps stocks)"
     }
    },
    "total": 5,
@@ -333,7 +333,7 @@
    "factors": {
     "Momentum": {
      "score": 0,
-     "note": "20-day move +3.4%, price is -2.4% vs its 50-day average"
+     "note": "20-day move +3.4%, price is -2.5% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -349,7 +349,7 @@
     },
     "Bond yields": {
      "score": 0,
-     "note": "US 10y yield changed +0.03 pts in ~3 months (falling helps stocks)"
+     "note": "US 10y yield changed +0.02 pts in ~3 months (falling helps stocks)"
     }
    },
    "total": 2,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -25.2%, price is -24.3% vs its 50-day average"
+     "note": "20-day move -25.0%, price is -24.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -384,11 +384,11 @@
   }
  },
  "macro": {
-  "real10": 2.86,
-  "y10": 4.99,
+  "real10": 2.84,
+  "y10": 4.98,
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
-  "vix": 16.94,
-  "dxy": 106.2
+  "vix": 17.0,
+  "dxy": 106.19
  }
 }
