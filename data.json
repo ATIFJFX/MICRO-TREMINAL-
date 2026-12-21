@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:58:51+00:00",
+ "updated": "2026-12-21T14:54:05+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -1,
-     "note": "20-day move +3.7%, price is -6.1% vs its 50-day average"
+     "note": "20-day move +3.6%, price is -6.2% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -229,7 +229,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.3% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +2.2% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -1,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move +3.9%, price is -12.4% vs its 50-day average"
+     "note": "20-day move +2.9%, price is -13.2% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -260,7 +260,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.3% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +2.2% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -1,
@@ -278,8 +278,8 @@
    "type": "index",
    "factors": {
     "Momentum": {
-     "score": 0,
-     "note": "20-day move +1.7%, price is -1.9% vs its 50-day average"
+     "score": 2,
+     "note": "20-day move +6.1%, price is -1.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -298,7 +298,7 @@
      "note": "US 10y yield changed +0.03 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": 3,
+   "total": 5,
    "max": 10
   },
   "NAS100": {
@@ -306,7 +306,7 @@
    "factors": {
     "Momentum": {
      "score": 2,
-     "note": "20-day move +4.9%, price is -0.2% vs its 50-day average"
+     "note": "20-day move +11.0%, price is -0.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -332,8 +332,8 @@
    "type": "index",
    "factors": {
     "Momentum": {
-     "score": -1,
-     "note": "20-day move +1.0%, price is -3.0% vs its 50-day average"
+     "score": 0,
+     "note": "20-day move +3.4%, price is -2.5% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -352,7 +352,7 @@
      "note": "US 10y yield changed +0.03 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": 1,
+   "total": 2,
    "max": 10
   },
   "BTCUSD": {
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -24.4%, price is -23.5% vs its 50-day average"
+     "note": "20-day move -24.8%, price is -23.9% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -376,7 +376,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.3%"
+     "note": "Dollar index 1-month move +2.2%"
     }
    },
    "total": -1,
@@ -388,7 +388,7 @@
   "y10": 4.99,
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
-  "vix": 17.34,
-  "dxy": 106.18
+  "vix": 17.32,
+  "dxy": 106.13
  }
 }
