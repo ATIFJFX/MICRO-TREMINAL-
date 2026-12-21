@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:21:59+00:00",
+ "updated": "2026-12-21T08:56:34+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -75,9 +75,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": 2,
-    "Technical": -1
+    "Technical": -2
    },
-   "total": -1
+   "total": -2
   },
   "AUD": {
    "scores": {
@@ -87,9 +87,9 @@
     "Jobs": 1,
     "COT": -1,
     "Seasonal": 0,
-    "Technical": -2
+    "Technical": -1
    },
-   "total": 1
+   "total": 2
   },
   "CAD": {
    "scores": {
@@ -216,8 +216,8 @@
    "type": "metal",
    "factors": {
     "Momentum": {
-     "score": 0,
-     "note": "20-day move +4.3%, price is -5.5% vs its 50-day average"
+     "score": -1,
+     "note": "20-day move +4.1%, price is -5.7% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -237,10 +237,10 @@
     },
     "Fear (VIX)": {
      "score": -2,
-     "note": "VIX 1-month change -52% (rising fear helps safe havens)"
+     "note": "VIX 1-month change -33% (rising fear helps safe havens)"
     }
    },
-   "total": -2,
+   "total": -3,
    "max": 12
   },
   "XAGUSD (Silver)": {
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move +4.9%, price is -11.6% vs its 50-day average"
+     "note": "20-day move +4.2%, price is -12.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -268,7 +268,7 @@
     },
     "Fear (VIX)": {
      "score": -2,
-     "note": "VIX 1-month change -52% (rising fear helps safe havens)"
+     "note": "VIX 1-month change -33% (rising fear helps safe havens)"
     }
    },
    "total": -6,
@@ -291,7 +291,7 @@
     },
     "Volatility (VIX)": {
      "score": 2,
-     "note": "VIX 1-month change -52% (falling VIX helps stocks)"
+     "note": "VIX 1-month change -33% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
@@ -318,7 +318,7 @@
     },
     "Volatility (VIX)": {
      "score": 2,
-     "note": "VIX 1-month change -52% (falling VIX helps stocks)"
+     "note": "VIX 1-month change -33% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
@@ -345,7 +345,7 @@
     },
     "Volatility (VIX)": {
      "score": 2,
-     "note": "VIX 1-month change -52% (falling VIX helps stocks)"
+     "note": "VIX 1-month change -33% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 0,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -22.9%, price is -22.1% vs its 50-day average"
+     "note": "20-day move -23.9%, price is -23.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -372,7 +372,7 @@
     },
     "Volatility (VIX)": {
      "score": 2,
-     "note": "VIX 1-month change -52% (risk appetite)"
+     "note": "VIX 1-month change -33% (risk appetite)"
     },
     "Dollar": {
      "score": -1,
@@ -388,7 +388,7 @@
   "y10": 4.99,
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
-  "vix": 17.39,
-  "dxy": 106.34
+  "vix": 17.72,
+  "dxy": 106.35
  }
 }
