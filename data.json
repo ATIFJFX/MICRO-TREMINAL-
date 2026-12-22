@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:46:23+00:00",
+ "updated": "2026-12-22T19:48:22+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -39,9 +39,9 @@
     "Jobs": -1,
     "COT": -1,
     "Seasonal": 1,
-    "Technical": -1
+    "Technical": 0
    },
-   "total": -5
+   "total": -4
   },
   "GBP": {
    "scores": {
@@ -51,9 +51,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": -1,
-    "Technical": 0
+    "Technical": -1
    },
-   "total": 4
+   "total": 3
   },
   "JPY": {
    "scores": {
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -1.2%, price is -6.8% vs its 50-day average"
+     "note": "20-day move -1.1%, price is -6.6% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -4.2%, price is -14.4% vs its 50-day average"
+     "note": "20-day move -3.7%, price is -13.9% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -279,7 +279,7 @@
    "factors": {
     "Momentum": {
      "score": 0,
-     "note": "20-day move +1.0%, price is -1.4% vs its 50-day average"
+     "note": "20-day move +1.0%, price is -1.5% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -306,7 +306,7 @@
    "factors": {
     "Momentum": {
      "score": 1,
-     "note": "20-day move +2.8%, price is -1.0% vs its 50-day average"
+     "note": "20-day move +2.7%, price is -1.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -333,7 +333,7 @@
    "factors": {
     "Momentum": {
      "score": -1,
-     "note": "20-day move +0.4%, price is -2.4% vs its 50-day average"
+     "note": "20-day move +0.2%, price is -2.5% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -23.2%, price is -22.4% vs its 50-day average"
+     "note": "20-day move -23.1%, price is -22.4% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -388,7 +388,7 @@
   "y10": 4.98,
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
-  "vix": 17.33,
+  "vix": 17.46,
   "dxy": 106.12
  }
 }
