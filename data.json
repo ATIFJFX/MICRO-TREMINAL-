@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:53:01+00:00",
+ "updated": "2026-12-22T03:48:21+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -39,9 +39,9 @@
     "Jobs": -1,
     "COT": -1,
     "Seasonal": 1,
-    "Technical": 0
+    "Technical": -1
    },
-   "total": -4
+   "total": -5
   },
   "GBP": {
    "scores": {
@@ -75,9 +75,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": 2,
-    "Technical": -1
+    "Technical": -2
    },
-   "total": -1
+   "total": -2
   },
   "AUD": {
    "scores": {
@@ -86,10 +86,10 @@
     "Growth": 1,
     "Jobs": 1,
     "COT": -1,
-    "Seasonal": 0,
-    "Technical": -2
+    "Seasonal": null,
+    "Technical": null
    },
-   "total": 1
+   "total": 3
   },
   "CAD": {
    "scores": {
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -1,
-     "note": "20-day move +3.3%, price is -6.5% vs its 50-day average"
+     "note": "20-day move +3.4%, price is -6.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move +2.9%, price is -13.2% vs its 50-day average"
+     "note": "20-day move +2.6%, price is -13.5% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -23.8%, price is -22.9% vs its 50-day average"
+     "note": "20-day move -23.3%, price is -22.4% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -389,6 +389,6 @@
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
   "vix": 17.0,
-  "dxy": 106.26
+  "dxy": 106.28
  }
 }
