@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:33:53+00:00",
+ "updated": "2026-12-22T22:38:29+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -39,9 +39,9 @@
     "Jobs": -1,
     "COT": -1,
     "Seasonal": 1,
-    "Technical": -1
+    "Technical": 0
    },
-   "total": -5
+   "total": -4
   },
   "GBP": {
    "scores": {
@@ -51,9 +51,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": -1,
-    "Technical": 0
+    "Technical": -1
    },
-   "total": 4
+   "total": 3
   },
   "JPY": {
    "scores": {
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -3.4%, price is -13.7% vs its 50-day average"
+     "note": "20-day move -3.2%, price is -13.5% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -18.8%, price is -18.1% vs its 50-day average"
+     "note": "20-day move -17.8%, price is -17.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -389,6 +389,6 @@
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
   "vix": 17.35,
-  "dxy": 106.12
+  "dxy": 106.14
  }
 }
