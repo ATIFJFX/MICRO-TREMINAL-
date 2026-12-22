@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:48:21+00:00",
+ "updated": "2026-12-22T04:48:40+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -39,9 +39,9 @@
     "Jobs": -1,
     "COT": -1,
     "Seasonal": 1,
-    "Technical": -1
+    "Technical": 0
    },
-   "total": -5
+   "total": -4
   },
   "GBP": {
    "scores": {
@@ -75,9 +75,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": 2,
-    "Technical": -2
+    "Technical": -1
    },
-   "total": -2
+   "total": -1
   },
   "AUD": {
    "scores": {
@@ -86,10 +86,10 @@
     "Growth": 1,
     "Jobs": 1,
     "COT": -1,
-    "Seasonal": null,
-    "Technical": null
+    "Seasonal": 0,
+    "Technical": -2
    },
-   "total": 3
+   "total": 1
   },
   "CAD": {
    "scores": {
@@ -216,8 +216,8 @@
    "type": "metal",
    "factors": {
     "Momentum": {
-     "score": -1,
-     "note": "20-day move +3.4%, price is -6.3% vs its 50-day average"
+     "score": -2,
+     "note": "20-day move +2.8%, price is -6.9% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -229,7 +229,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.4% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +2.3% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -1,
@@ -240,7 +240,7 @@
      "note": "VIX 1-month change -36% (rising fear helps safe havens)"
     }
    },
-   "total": -3,
+   "total": -4,
    "max": 12
   },
   "XAGUSD (Silver)": {
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move +2.6%, price is -13.5% vs its 50-day average"
+     "note": "20-day move +1.7%, price is -14.2% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -260,7 +260,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.4% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +2.3% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -1,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -23.3%, price is -22.4% vs its 50-day average"
+     "note": "20-day move -23.4%, price is -22.6% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -376,7 +376,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.4%"
+     "note": "Dollar index 1-month move +2.3%"
     }
    },
    "total": -1,
@@ -389,6 +389,6 @@
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
   "vix": 17.0,
-  "dxy": 106.28
+  "dxy": 106.23
  }
 }
