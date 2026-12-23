@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:44:40+00:00",
+ "updated": "2026-12-23T20:38:21+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -37,11 +37,11 @@
     "Inflation": -1,
     "Growth": -1,
     "Jobs": -1,
-    "COT": -1,
+    "COT": -2,
     "Seasonal": 1,
     "Technical": 0
    },
-   "total": -3
+   "total": -4
   },
   "GBP": {
    "scores": {
@@ -85,11 +85,11 @@
     "Inflation": 0,
     "Growth": 1,
     "Jobs": 1,
-    "COT": -1,
+    "COT": -2,
     "Seasonal": 0,
     "Technical": -1
    },
-   "total": 2
+   "total": 1
   },
   "CAD": {
    "scores": {
@@ -97,11 +97,11 @@
     "Inflation": -1,
     "Growth": 1,
     "Jobs": -2,
-    "COT": -1,
+    "COT": -2,
     "Seasonal": 0,
     "Technical": 1
    },
-   "total": -3
+   "total": -4
   },
   "NZD": {
    "scores": {
@@ -118,44 +118,44 @@
  },
  "cot": {
   "USD": {
-   "net": 17617,
+   "net": 18371,
    "pct": 92,
-   "date": "2026-12-16"
+   "date": "2026-12-21"
   },
   "EUR": {
-   "net": -80294,
-   "pct": 21,
-   "date": "2026-12-16"
+   "net": -83079,
+   "pct": 19,
+   "date": "2026-12-21"
   },
   "GBP": {
-   "net": -10105,
-   "pct": 100,
-   "date": "2026-12-16"
+   "net": -20938,
+   "pct": 90,
+   "date": "2026-12-21"
   },
   "JPY": {
-   "net": 4824,
-   "pct": 63,
-   "date": "2026-12-16"
+   "net": 17512,
+   "pct": 75,
+   "date": "2026-12-21"
   },
   "CHF": {
-   "net": -20840,
-   "pct": 83,
-   "date": "2026-12-16"
+   "net": -21578,
+   "pct": 81,
+   "date": "2026-12-21"
   },
   "AUD": {
-   "net": -88451,
-   "pct": 21,
-   "date": "2026-12-16"
+   "net": -99527,
+   "pct": 17,
+   "date": "2026-12-21"
   },
   "CAD": {
-   "net": -126089,
-   "pct": 21,
-   "date": "2026-12-16"
+   "net": -138684,
+   "pct": 19,
+   "date": "2026-12-21"
   },
   "NZD": {
-   "net": -45911,
-   "pct": 44,
-   "date": "2026-12-16"
+   "net": -45021,
+   "pct": 48,
+   "date": "2026-12-21"
   }
  },
  "factor_vals": {
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move +1.7%, price is -6.1% vs its 50-day average"
+     "note": "20-day move +1.9%, price is -5.9% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -225,11 +225,11 @@
     },
     "COT (big speculators)": {
      "score": 0,
-     "note": "Net position +168,557, at the 42th percentile of the last 52 weeks"
+     "note": "Net position +169,813, at the 44th percentile of the last 52 weeks"
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.0% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +1.9% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -1,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move +2.7%, price is -12.6% vs its 50-day average"
+     "note": "20-day move +3.1%, price is -12.4% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -256,11 +256,11 @@
     },
     "COT (big speculators)": {
      "score": -2,
-     "note": "Net position +13,527, at the 4th percentile of the last 52 weeks"
+     "note": "Net position +11,837, at the 2th percentile of the last 52 weeks"
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.0% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +1.9% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": -1,
@@ -279,15 +279,15 @@
    "factors": {
     "Momentum": {
      "score": 0,
-     "note": "20-day move +1.7%, price is -0.8% vs its 50-day average"
+     "note": "20-day move +1.8%, price is -0.8% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
      "note": "Average December return in past years: +0.1%"
     },
     "COT (big speculators)": {
-     "score": 1,
-     "note": "Net position -46,234, at the 75th percentile of the last 52 weeks"
+     "score": 0,
+     "note": "Net position -112,151, at the 44th percentile of the last 52 weeks"
     },
     "Volatility (VIX)": {
      "score": 2,
@@ -298,23 +298,23 @@
      "note": "US 10y yield changed -0.09 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": 3,
+   "total": 2,
    "max": 10
   },
   "NAS100": {
    "type": "index",
    "factors": {
     "Momentum": {
-     "score": 1,
-     "note": "20-day move +3.8%, price is +0.1% vs its 50-day average"
+     "score": 2,
+     "note": "20-day move +4.0%, price is +0.2% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
      "note": "Average December return in past years: -0.1%"
     },
     "COT (big speculators)": {
-     "score": 1,
-     "note": "Net position +22,343, at the 65th percentile of the last 52 weeks"
+     "score": 2,
+     "note": "Net position +41,209, at the 87th percentile of the last 52 weeks"
     },
     "Volatility (VIX)": {
      "score": 2,
@@ -325,7 +325,7 @@
      "note": "US 10y yield changed -0.09 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": 4,
+   "total": 6,
    "max": 10
   },
   "US30": {
@@ -340,8 +340,8 @@
      "note": "Average December return in past years: +0.3%"
     },
     "COT (big speculators)": {
-     "score": 0,
-     "note": "Net position +2,631, at the 48th percentile of the last 52 weeks"
+     "score": -1,
+     "note": "Net position +400, at the 35th percentile of the last 52 weeks"
     },
     "Volatility (VIX)": {
      "score": 2,
@@ -352,7 +352,7 @@
      "note": "US 10y yield changed -0.09 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": 2,
+   "total": 1,
    "max": 10
   },
   "BTCUSD": {
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -10.8%, price is -18.6% vs its 50-day average"
+     "note": "20-day move -10.6%, price is -18.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -368,7 +368,7 @@
     },
     "COT (big speculators)": {
      "score": -2,
-     "note": "Net position -1,075, at the 2th percentile of the last 52 weeks"
+     "note": "Net position +739, at the 17th percentile of the last 52 weeks"
     },
     "Volatility (VIX)": {
      "score": 2,
@@ -376,7 +376,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.0%"
+     "note": "Dollar index 1-month move +1.9%"
     }
    },
    "total": -1,
@@ -389,6 +389,6 @@
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
   "vix": 15.86,
-  "dxy": 106.36
+  "dxy": 106.34
  }
 }
