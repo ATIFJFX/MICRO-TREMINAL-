@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:34:04+00:00",
+ "updated": "2026-12-23T00:56:06+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -39,9 +39,9 @@
     "Jobs": -1,
     "COT": -1,
     "Seasonal": 1,
-    "Technical": -1
+    "Technical": 0
    },
-   "total": -5
+   "total": -4
   },
   "GBP": {
    "scores": {
@@ -51,9 +51,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": -1,
-    "Technical": 0
+    "Technical": -1
    },
-   "total": 4
+   "total": 3
   },
   "JPY": {
    "scores": {
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -3.1%, price is -13.4% vs its 50-day average"
+     "note": "20-day move -3.3%, price is -13.6% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -332,8 +332,8 @@
    "type": "index",
    "factors": {
     "Momentum": {
-     "score": -1,
-     "note": "20-day move +0.4%, price is -2.4% vs its 50-day average"
+     "score": 0,
+     "note": "20-day move +3.4%, price is -2.5% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -352,7 +352,7 @@
      "note": "US 10y yield changed -0.09 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": 1,
+   "total": 2,
    "max": 10
   },
   "BTCUSD": {
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -18.2%, price is -17.5% vs its 50-day average"
+     "note": "20-day move -19.4%, price is -18.7% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -389,6 +389,6 @@
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
   "vix": 17.35,
-  "dxy": 106.13
+  "dxy": 106.12
  }
 }
