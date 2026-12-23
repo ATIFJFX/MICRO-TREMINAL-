@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:57:02+00:00",
+ "updated": "2026-12-23T14:51:44+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move +1.0%, price is -6.8% vs its 50-day average"
+     "note": "20-day move +1.1%, price is -6.7% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move +0.4%, price is -14.6% vs its 50-day average"
+     "note": "20-day move +1.0%, price is -14.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -278,8 +278,8 @@
    "type": "index",
    "factors": {
     "Momentum": {
-     "score": 2,
-     "note": "20-day move +6.3%, price is -1.1% vs its 50-day average"
+     "score": 0,
+     "note": "20-day move +1.4%, price is -1.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -298,15 +298,15 @@
      "note": "US 10y yield changed -0.09 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": 5,
+   "total": 3,
    "max": 10
   },
   "NAS100": {
    "type": "index",
    "factors": {
     "Momentum": {
-     "score": 2,
-     "note": "20-day move +11.5%, price is +0.3% vs its 50-day average"
+     "score": 1,
+     "note": "20-day move +3.5%, price is -0.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -325,7 +325,7 @@
      "note": "US 10y yield changed -0.09 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": 5,
+   "total": 4,
    "max": 10
   },
   "US30": {
@@ -333,7 +333,7 @@
    "factors": {
     "Momentum": {
      "score": 0,
-     "note": "20-day move +3.4%, price is -2.5% vs its 50-day average"
+     "note": "20-day move +0.7%, price is -2.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -11.2%, price is -18.9% vs its 50-day average"
+     "note": "20-day move -11.9%, price is -19.5% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -389,6 +389,6 @@
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
   "vix": 17.22,
-  "dxy": 106.36
+  "dxy": 106.42
  }
 }
