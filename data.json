@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:41:28+00:00",
+ "updated": "2026-12-23T12:52:48+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move +1.6%, price is -6.2% vs its 50-day average"
+     "note": "20-day move +1.5%, price is -6.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move +2.0%, price is -13.3% vs its 50-day average"
+     "note": "20-day move +1.7%, price is -13.5% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -10.6%, price is -18.3% vs its 50-day average"
+     "note": "20-day move -10.4%, price is -18.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -388,7 +388,7 @@
   "y10": 5.02,
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
-  "vix": 17.26,
-  "dxy": 106.3
+  "vix": 17.21,
+  "dxy": 106.32
  }
 }
