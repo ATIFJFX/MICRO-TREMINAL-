@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:58:34+00:00",
+ "updated": "2026-12-24T08:08:51+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": 0,
-     "note": "20-day move +3.9%, price is -4.6% vs its 50-day average"
+     "note": "20-day move +3.8%, price is -4.6% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -228,7 +228,7 @@
      "note": "Net position +169,813, at the 44th percentile of the last 52 weeks"
     },
     "Dollar": {
-     "score": -1,
+     "score": -2,
      "note": "Dollar index 1-month move +2.5% (weaker dollar helps metals)"
     },
     "Real yields": {
@@ -240,7 +240,7 @@
      "note": "VIX 1-month change -45% (rising fear helps safe havens)"
     }
    },
-   "total": -1,
+   "total": -2,
    "max": 12
   },
   "XAGUSD (Silver)": {
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -1,
-     "note": "20-day move +6.7%, price is -10.3% vs its 50-day average"
+     "note": "20-day move +6.7%, price is -10.4% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -259,7 +259,7 @@
      "note": "Net position +11,837, at the 2th percentile of the last 52 weeks"
     },
     "Dollar": {
-     "score": -1,
+     "score": -2,
      "note": "Dollar index 1-month move +2.5% (weaker dollar helps metals)"
     },
     "Real yields": {
@@ -271,7 +271,7 @@
      "note": "VIX 1-month change -45% (rising fear helps safe havens)"
     }
    },
-   "total": -4,
+   "total": -5,
    "max": 12
   },
   "SPX500": {
@@ -359,8 +359,8 @@
    "type": "crypto",
    "factors": {
     "Momentum": {
-     "score": -2,
-     "note": "20-day move -9.8%, price is -17.6% vs its 50-day average"
+     "score": -1,
+     "note": "20-day move +5.5%, price is -16.2% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -375,7 +375,7 @@
      "note": "VIX 1-month change -45% (risk appetite)"
     },
     "Dollar": {
-     "score": -1,
+     "score": -2,
      "note": "Dollar index 1-month move +2.5%"
     }
    },
@@ -389,6 +389,6 @@
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
   "vix": 15.68,
-  "dxy": 106.24
+  "dxy": 106.26
  }
 }
