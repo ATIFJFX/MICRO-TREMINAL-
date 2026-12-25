@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:38:10+00:00",
+ "updated": "2026-12-25T23:31:34+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -86,10 +86,10 @@
     "Growth": 1,
     "Jobs": 1,
     "COT": -2,
-    "Seasonal": 0,
+    "Seasonal": 1,
     "Technical": 0
    },
-   "total": 2
+   "total": 3
   },
   "CAD": {
    "scores": {
@@ -110,10 +110,10 @@
     "Growth": -2,
     "Jobs": -1,
     "COT": 0,
-    "Seasonal": 1,
-    "Technical": 0
+    "Seasonal": null,
+    "Technical": null
    },
-   "total": -2
+   "total": -3
   }
  },
  "cot": {
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": 0,
-     "note": "20-day move +16.0%, price is -11.9% vs its 50-day average"
+     "note": "20-day move +15.9%, price is -11.9% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
