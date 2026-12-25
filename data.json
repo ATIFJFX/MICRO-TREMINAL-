@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:43:30+00:00",
+ "updated": "2026-12-25T19:41:25+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -38,10 +38,10 @@
     "Growth": -1,
     "Jobs": -1,
     "COT": -2,
-    "Seasonal": null,
-    "Technical": null
+    "Seasonal": 1,
+    "Technical": 0
    },
-   "total": -5
+   "total": -4
   },
   "GBP": {
    "scores": {
@@ -86,10 +86,10 @@
     "Growth": 1,
     "Jobs": 1,
     "COT": -2,
-    "Seasonal": 1,
+    "Seasonal": 0,
     "Technical": -1
    },
-   "total": 2
+   "total": 1
   },
   "CAD": {
    "scores": {
