@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:47:08+00:00",
+ "updated": "2026-12-25T13:51:56+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -359,8 +359,8 @@
    "type": "crypto",
    "factors": {
     "Momentum": {
-     "score": 1,
-     "note": "20-day move +16.8%, price is -11.3% vs its 50-day average"
+     "score": 0,
+     "note": "20-day move +15.6%, price is -12.2% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -379,7 +379,7 @@
      "note": "Dollar index 1-month move +2.3%"
     }
    },
-   "total": 2,
+   "total": 1,
    "max": 10
   }
  },
