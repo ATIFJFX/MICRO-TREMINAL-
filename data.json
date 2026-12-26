@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:49:52+00:00",
+ "updated": "2026-12-26T07:52:33+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -62,8 +62,8 @@
     "Growth": -1,
     "Jobs": 2,
     "COT": 1,
-    "Seasonal": -1,
-    "Technical": 1
+    "Seasonal": null,
+    "Technical": null
    },
    "total": 2
   },
@@ -98,10 +98,10 @@
     "Growth": 1,
     "Jobs": -2,
     "COT": -2,
-    "Seasonal": 0,
+    "Seasonal": -1,
     "Technical": 1
    },
-   "total": -4
+   "total": -5
   },
   "NZD": {
    "scores": {
@@ -111,9 +111,9 @@
     "Jobs": -1,
     "COT": 0,
     "Seasonal": 1,
-    "Technical": 0
+    "Technical": 1
    },
-   "total": -2
+   "total": -1
   }
  },
  "cot": {
@@ -359,8 +359,8 @@
    "type": "crypto",
    "factors": {
     "Momentum": {
-     "score": 0,
-     "note": "20-day move +13.7%, price is -13.5% vs its 50-day average"
+     "score": -1,
+     "note": "20-day move +5.9%, price is -12.4% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -379,7 +379,7 @@
      "note": "Dollar index 1-month move +2.3%"
     }
    },
-   "total": 1,
+   "total": 0,
    "max": 10
   }
  },
