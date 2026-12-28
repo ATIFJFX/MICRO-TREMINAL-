@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:55:16+00:00",
+ "updated": "2026-12-28T05:04:12+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -216,8 +216,8 @@
    "type": "metal",
    "factors": {
     "Momentum": {
-     "score": -2,
-     "note": "20-day move -1.0%, price is -6.1% vs its 50-day average"
+     "score": -1,
+     "note": "20-day move +3.1%, price is -5.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -229,7 +229,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.2% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +2.3% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": 0,
@@ -240,7 +240,7 @@
      "note": "VIX 1-month change -45% (rising fear helps safe havens)"
     }
    },
-   "total": -3,
+   "total": -2,
    "max": 12
   },
   "XAGUSD (Silver)": {
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -2.8%, price is -11.4% vs its 50-day average"
+     "note": "20-day move +5.9%, price is -11.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -260,7 +260,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.2% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +2.3% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": 0,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -1,
-     "note": "20-day move +2.4%, price is -12.6% vs its 50-day average"
+     "note": "20-day move +1.8%, price is -13.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -376,7 +376,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.2%"
+     "note": "Dollar index 1-month move +2.3%"
     }
    },
    "total": 0,
@@ -389,6 +389,6 @@
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
   "vix": 14.82,
-  "dxy": 106.29
+  "dxy": 106.06
  }
 }
