@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:47:56+00:00",
+ "updated": "2026-12-28T16:50:23+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -51,9 +51,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": -1,
-    "Technical": 0
+    "Technical": -1
    },
-   "total": 4
+   "total": 3
   },
   "JPY": {
    "scores": {
@@ -87,9 +87,9 @@
     "Jobs": 1,
     "COT": -2,
     "Seasonal": 0,
-    "Technical": -1
+    "Technical": 0
    },
-   "total": 1
+   "total": 2
   },
   "CAD": {
    "scores": {
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -0.8%, price is -6.0% vs its 50-day average"
+     "note": "20-day move -1.1%, price is -6.2% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -237,7 +237,7 @@
     },
     "Fear (VIX)": {
      "score": -2,
-     "note": "VIX 1-month change -32% (rising fear helps safe havens)"
+     "note": "VIX 1-month change -33% (rising fear helps safe havens)"
     }
    },
    "total": -3,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -2.6%, price is -11.2% vs its 50-day average"
+     "note": "20-day move -2.9%, price is -11.5% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -268,7 +268,7 @@
     },
     "Fear (VIX)": {
      "score": -2,
-     "note": "VIX 1-month change -32% (rising fear helps safe havens)"
+     "note": "VIX 1-month change -33% (rising fear helps safe havens)"
     }
    },
    "total": -5,
@@ -278,8 +278,8 @@
    "type": "index",
    "factors": {
     "Momentum": {
-     "score": 0,
-     "note": "20-day move +1.3%, price is -0.1% vs its 50-day average"
+     "score": 1,
+     "note": "20-day move +1.5%, price is +0.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -291,14 +291,14 @@
     },
     "Volatility (VIX)": {
      "score": 2,
-     "note": "VIX 1-month change -32% (falling VIX helps stocks)"
+     "note": "VIX 1-month change -33% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 1,
      "note": "US 10y yield changed -0.16 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": 3,
+   "total": 4,
    "max": 10
   },
   "NAS100": {
@@ -306,7 +306,7 @@
    "factors": {
     "Momentum": {
      "score": 2,
-     "note": "20-day move +3.8%, price is +0.5% vs its 50-day average"
+     "note": "20-day move +4.0%, price is +0.7% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -318,7 +318,7 @@
     },
     "Volatility (VIX)": {
      "score": 2,
-     "note": "VIX 1-month change -32% (falling VIX helps stocks)"
+     "note": "VIX 1-month change -33% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 1,
@@ -332,8 +332,8 @@
    "type": "index",
    "factors": {
     "Momentum": {
-     "score": -1,
-     "note": "20-day move -0.7%, price is -1.0% vs its 50-day average"
+     "score": 0,
+     "note": "20-day move -0.6%, price is -0.8% vs its 50-day average"
     },
     "Seasonal": {
      "score": 0,
@@ -345,14 +345,14 @@
     },
     "Volatility (VIX)": {
      "score": 2,
-     "note": "VIX 1-month change -32% (falling VIX helps stocks)"
+     "note": "VIX 1-month change -33% (falling VIX helps stocks)"
     },
     "Bond yields": {
      "score": 1,
      "note": "US 10y yield changed -0.16 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": 1,
+   "total": 2,
    "max": 10
   },
   "BTCUSD": {
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -1,
-     "note": "20-day move +2.8%, price is -11.7% vs its 50-day average"
+     "note": "20-day move +2.6%, price is -11.8% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -372,7 +372,7 @@
     },
     "Volatility (VIX)": {
      "score": 2,
-     "note": "VIX 1-month change -32% (risk appetite)"
+     "note": "VIX 1-month change -33% (risk appetite)"
     },
     "Dollar": {
      "score": -1,
@@ -388,7 +388,7 @@
   "y10": 5.02,
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
-  "vix": 16.13,
-  "dxy": 106.38
+  "vix": 16.07,
+  "dxy": 106.41
  }
 }
