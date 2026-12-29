@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:38:10+00:00",
+ "updated": "2026-12-29T01:40:40+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -38,8 +38,8 @@
     "Growth": -1,
     "Jobs": -1,
     "COT": -2,
-    "Seasonal": 2,
-    "Technical": -2
+    "Seasonal": 1,
+    "Technical": -1
    },
    "total": -5
   },
@@ -51,9 +51,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": -1,
-    "Technical": -1
+    "Technical": 0
    },
-   "total": 3
+   "total": 4
   },
   "JPY": {
    "scores": {
@@ -63,9 +63,9 @@
     "Jobs": 2,
     "COT": 1,
     "Seasonal": -1,
-    "Technical": 1
+    "Technical": 0
    },
-   "total": 2
+   "total": 1
   },
   "CHF": {
    "scores": {
@@ -74,8 +74,8 @@
     "Growth": 0,
     "Jobs": 0,
     "COT": 2,
-    "Seasonal": null,
-    "Technical": null
+    "Seasonal": 2,
+    "Technical": -2
    },
    "total": -2
   },
@@ -86,10 +86,10 @@
     "Growth": 1,
     "Jobs": 1,
     "COT": -2,
-    "Seasonal": 1,
+    "Seasonal": 0,
     "Technical": -1
    },
-   "total": 2
+   "total": 1
   },
   "CAD": {
    "scores": {
@@ -111,9 +111,9 @@
     "Jobs": -1,
     "COT": 0,
     "Seasonal": 1,
-    "Technical": 0
+    "Technical": 1
    },
-   "total": -2
+   "total": -1
   }
  },
  "cot": {
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -0.7%, price is -5.8% vs its 50-day average"
+     "note": "20-day move -0.4%, price is -5.6% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -2.2%, price is -10.8% vs its 50-day average"
+     "note": "20-day move -1.5%, price is -10.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -1,
-     "note": "20-day move +3.4%, price is -11.1% vs its 50-day average"
+     "note": "20-day move +3.5%, price is -11.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -389,6 +389,6 @@
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
   "vix": 15.43,
-  "dxy": 106.42
+  "dxy": 106.36
  }
 }
