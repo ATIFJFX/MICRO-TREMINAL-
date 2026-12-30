@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:38:08+00:00",
+ "updated": "2026-12-30T22:38:16+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -86,10 +86,10 @@
     "Growth": 1,
     "Jobs": 1,
     "COT": -2,
-    "Seasonal": 0,
+    "Seasonal": 1,
     "Technical": -1
    },
-   "total": 1
+   "total": 2
   },
   "CAD": {
    "scores": {
@@ -110,10 +110,10 @@
     "Growth": -2,
     "Jobs": -1,
     "COT": 0,
-    "Seasonal": 1,
-    "Technical": 0
+    "Seasonal": null,
+    "Technical": null
    },
-   "total": -2
+   "total": -3
   }
  },
  "cot": {
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -2.6%, price is -7.4% vs its 50-day average"
+     "note": "20-day move -2.5%, price is -7.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -229,7 +229,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.2% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +2.1% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": 0,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -5.2%, price is -13.1% vs its 50-day average"
+     "note": "20-day move -5.0%, price is -13.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -260,7 +260,7 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.2% (weaker dollar helps metals)"
+     "note": "Dollar index 1-month move +2.1% (weaker dollar helps metals)"
     },
     "Real yields": {
      "score": 0,
@@ -359,8 +359,8 @@
    "type": "crypto",
    "factors": {
     "Momentum": {
-     "score": -1,
-     "note": "20-day move +4.4%, price is -9.4% vs its 50-day average"
+     "score": 0,
+     "note": "20-day move +5.7%, price is -8.2% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -376,10 +376,10 @@
     },
     "Dollar": {
      "score": -1,
-     "note": "Dollar index 1-month move +2.2%"
+     "note": "Dollar index 1-month move +2.1%"
     }
    },
-   "total": 2,
+   "total": 3,
    "max": 10
   }
  },
@@ -389,6 +389,6 @@
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
   "vix": 16.82,
-  "dxy": 106.98
+  "dxy": 106.95
  }
 }
