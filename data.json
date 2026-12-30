@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:52:58+00:00",
+ "updated": "2026-12-30T01:57:28+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -63,9 +63,9 @@
     "Jobs": 2,
     "COT": 1,
     "Seasonal": -1,
-    "Technical": 0
+    "Technical": 1
    },
-   "total": 1
+   "total": 2
   },
   "CHF": {
    "scores": {
@@ -98,10 +98,10 @@
     "Growth": 1,
     "Jobs": -2,
     "COT": -2,
-    "Seasonal": 0,
-    "Technical": 1
+    "Seasonal": null,
+    "Technical": null
    },
-   "total": -4
+   "total": -5
   },
   "NZD": {
    "scores": {
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -3.0%, price is -7.0% vs its 50-day average"
+     "note": "20-day move -2.9%, price is -7.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -4.6%, price is -11.7% vs its 50-day average"
+     "note": "20-day move -4.5%, price is -11.6% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -389,6 +389,6 @@
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
   "vix": 15.55,
-  "dxy": 106.77
+  "dxy": 106.82
  }
 }
