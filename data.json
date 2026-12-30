@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:40:03+00:00",
+ "updated": "2026-12-30T12:50:33+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -51,9 +51,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": -1,
-    "Technical": -1
+    "Technical": 0
    },
-   "total": 3
+   "total": 4
   },
   "JPY": {
    "scores": {
@@ -87,9 +87,9 @@
     "Jobs": 1,
     "COT": -2,
     "Seasonal": 0,
-    "Technical": 0
+    "Technical": -1
    },
-   "total": 2
+   "total": 1
   },
   "CAD": {
    "scores": {
@@ -217,7 +217,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -2.1%, price is -6.9% vs its 50-day average"
+     "note": "20-day move -2.4%, price is -7.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -4.2%, price is -12.2% vs its 50-day average"
+     "note": "20-day move -4.1%, price is -12.1% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": -1,
-     "note": "20-day move +4.2%, price is -9.5% vs its 50-day average"
+     "note": "20-day move +3.8%, price is -9.9% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -388,7 +388,7 @@
   "y10": 5.04,
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
-  "vix": 15.67,
+  "vix": 15.58,
   "dxy": 106.91
  }
 }
