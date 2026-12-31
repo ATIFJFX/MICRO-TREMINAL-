@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:49:10+00:00",
+ "updated": "2026-12-31T10:48:00+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -50,10 +50,10 @@
     "Growth": 0,
     "Jobs": 0,
     "COT": 2,
-    "Seasonal": -1,
-    "Technical": 0
+    "Seasonal": null,
+    "Technical": null
    },
-   "total": 4
+   "total": 5
   },
   "JPY": {
    "scores": {
@@ -98,10 +98,10 @@
     "Growth": 1,
     "Jobs": -2,
     "COT": -2,
-    "Seasonal": 0,
+    "Seasonal": -1,
     "Technical": 1
    },
-   "total": -4
+   "total": -5
   },
   "NZD": {
    "scores": {
@@ -248,7 +248,7 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -4.0%, price is -8.4% vs its 50-day average"
+     "note": "20-day move -3.9%, price is -8.3% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -360,7 +360,7 @@
    "factors": {
     "Momentum": {
      "score": 0,
-     "note": "20-day move +8.2%, price is -5.1% vs its 50-day average"
+     "note": "20-day move +8.4%, price is -5.0% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
@@ -388,7 +388,7 @@
   "y10": 5.07,
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
-  "vix": 17.71,
+  "vix": 17.69,
   "dxy": 106.98
  }
 }
