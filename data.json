@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:01:54+00:00",
+ "updated": "2027-01-01T03:53:33+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -51,9 +51,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": 2,
-    "Technical": 0
+    "Technical": -1
    },
-   "total": 7
+   "total": 6
   },
   "JPY": {
    "scores": {
@@ -75,9 +75,9 @@
     "Jobs": 0,
     "COT": 2,
     "Seasonal": -1,
-    "Technical": -1
+    "Technical": -2
    },
-   "total": -4
+   "total": -5
   },
   "AUD": {
    "scores": {
@@ -87,9 +87,9 @@
     "Jobs": 1,
     "COT": -2,
     "Seasonal": 1,
-    "Technical": -2
+    "Technical": 0
    },
-   "total": 1
+   "total": 3
   },
   "CAD": {
    "scores": {
@@ -98,10 +98,10 @@
     "Growth": 1,
     "Jobs": -2,
     "COT": -2,
-    "Seasonal": null,
-    "Technical": null
+    "Seasonal": 0,
+    "Technical": 1
    },
-   "total": -5
+   "total": -4
   },
   "NZD": {
    "scores": {
@@ -111,9 +111,9 @@
     "Jobs": -1,
     "COT": 0,
     "Seasonal": 0,
-    "Technical": 1
+    "Technical": 0
    },
-   "total": -2
+   "total": -3
   }
  },
  "cot": {
