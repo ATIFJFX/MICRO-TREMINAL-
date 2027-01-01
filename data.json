@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:58:47+00:00",
+ "updated": "2027-01-01T05:56:32+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -25,11 +25,11 @@
     "Inflation": 1,
     "Growth": 2,
     "Jobs": 1,
-    "COT": null,
+    "COT": 2,
     "Seasonal": -2,
     "Technical": 2
    },
-   "total": 5
+   "total": 7
   },
   "EUR": {
    "scores": {
@@ -37,11 +37,11 @@
     "Inflation": -1,
     "Growth": -1,
     "Jobs": -1,
-    "COT": null,
+    "COT": -2,
     "Seasonal": -1,
     "Technical": -1
    },
-   "total": -5
+   "total": -7
   },
   "GBP": {
    "scores": {
@@ -50,10 +50,10 @@
     "Growth": 0,
     "Jobs": 0,
     "COT": 2,
-    "Seasonal": null,
-    "Technical": null
+    "Seasonal": 2,
+    "Technical": -1
    },
-   "total": 5
+   "total": 6
   },
   "JPY": {
    "scores": {
@@ -61,11 +61,11 @@
     "Inflation": 1,
     "Growth": -1,
     "Jobs": 2,
-    "COT": null,
+    "COT": 1,
     "Seasonal": 1,
     "Technical": 1
    },
-   "total": 3
+   "total": 4
   },
   "CHF": {
    "scores": {
@@ -73,11 +73,11 @@
     "Inflation": -2,
     "Growth": 0,
     "Jobs": 0,
-    "COT": null,
+    "COT": 2,
     "Seasonal": -1,
     "Technical": -2
    },
-   "total": -7
+   "total": -5
   },
   "AUD": {
    "scores": {
@@ -85,11 +85,11 @@
     "Inflation": 0,
     "Growth": 1,
     "Jobs": 1,
-    "COT": null,
-    "Seasonal": 2,
-    "Technical": -1
+    "COT": -2,
+    "Seasonal": 1,
+    "Technical": 0
    },
-   "total": 5
+   "total": 3
   },
   "CAD": {
    "scores": {
@@ -97,11 +97,11 @@
     "Inflation": -1,
     "Growth": 1,
     "Jobs": -2,
-    "COT": null,
-    "Seasonal": 1,
+    "COT": -2,
+    "Seasonal": 0,
     "Technical": 1
    },
-   "total": -1
+   "total": -4
   },
   "NZD": {
    "scores": {
@@ -109,7 +109,7 @@
     "Inflation": 0,
     "Growth": -2,
     "Jobs": -1,
-    "COT": null,
+    "COT": 0,
     "Seasonal": 0,
     "Technical": 0
    },
@@ -117,9 +117,44 @@
   }
  },
  "cot": {
+  "USD": {
+   "net": 17927,
+   "pct": 90,
+   "date": "2026-12-28"
+  },
+  "EUR": {
+   "net": -85679,
+   "pct": 19,
+   "date": "2026-12-28"
+  },
   "GBP": {
    "net": -8437,
    "pct": 100,
+   "date": "2026-12-28"
+  },
+  "JPY": {
+   "net": 466,
+   "pct": 63,
+   "date": "2026-12-28"
+  },
+  "CHF": {
+   "net": -20361,
+   "pct": 85,
+   "date": "2026-12-28"
+  },
+  "AUD": {
+   "net": -99802,
+   "pct": 17,
+   "date": "2026-12-28"
+  },
+  "CAD": {
+   "net": -141473,
+   "pct": 19,
+   "date": "2026-12-28"
+  },
+  "NZD": {
+   "net": -43524,
+   "pct": 50,
    "date": "2026-12-28"
   }
  },
@@ -182,11 +217,15 @@
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -2.5%, price is -5.6% vs its 50-day average"
+     "note": "20-day move -2.3%, price is -5.4% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
-     "note": "Average January return in past years: +3.3%"
+     "note": "Average January return in past years: +3.1%"
+    },
+    "COT (big speculators)": {
+     "score": -1,
+     "note": "Net position +166,059, at the 37th percentile of the last 52 weeks"
     },
     "Dollar": {
      "score": -1,
@@ -201,19 +240,23 @@
      "note": "VIX 1-month change -4% (rising fear helps safe havens)"
     }
    },
-   "total": -1,
-   "max": 10
+   "total": -2,
+   "max": 12
   },
   "XAGUSD (Silver)": {
    "type": "metal",
    "factors": {
     "Momentum": {
      "score": -2,
-     "note": "20-day move -3.8%, price is -8.3% vs its 50-day average"
+     "note": "20-day move -4.1%, price is -8.5% vs its 50-day average"
     },
     "Seasonal": {
      "score": 2,
      "note": "Average January return in past years: +3.2%"
+    },
+    "COT (big speculators)": {
+     "score": -2,
+     "note": "Net position +11,237, at the 2th percentile of the last 52 weeks"
     },
     "Dollar": {
      "score": -1,
@@ -228,8 +271,8 @@
      "note": "VIX 1-month change -4% (rising fear helps safe havens)"
     }
    },
-   "total": -1,
-   "max": 10
+   "total": -3,
+   "max": 12
   },
   "SPX500": {
    "type": "index",
@@ -269,6 +312,10 @@
      "score": 2,
      "note": "Average January return in past years: +3.4%"
     },
+    "COT (big speculators)": {
+     "score": 2,
+     "note": "Net position +40,290, at the 85th percentile of the last 52 weeks"
+    },
     "Volatility (VIX)": {
      "score": 0,
      "note": "VIX 1-month change -4% (falling VIX helps stocks)"
@@ -278,8 +325,8 @@
      "note": "US 10y yield changed -0.18 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": 3,
-   "max": 8
+   "total": 5,
+   "max": 10
   },
   "US30": {
    "type": "index",
@@ -292,6 +339,10 @@
      "score": 2,
      "note": "Average January return in past years: +1.8%"
     },
+    "COT (big speculators)": {
+     "score": -1,
+     "note": "Net position +749, at the 38th percentile of the last 52 weeks"
+    },
     "Volatility (VIX)": {
      "score": 0,
      "note": "VIX 1-month change -4% (falling VIX helps stocks)"
@@ -301,8 +352,8 @@
      "note": "US 10y yield changed -0.18 pts in ~3 months (falling helps stocks)"
     }
    },
-   "total": 1,
-   "max": 8
+   "total": 0,
+   "max": 10
   },
   "BTCUSD": {
    "type": "crypto",
@@ -315,6 +366,10 @@
      "score": 1,
      "note": "Average January return in past years: +3.3%"
     },
+    "COT (big speculators)": {
+     "score": 1,
+     "note": "Net position +2,523, at the 67th percentile of the last 52 weeks"
+    },
     "Volatility (VIX)": {
      "score": 0,
      "note": "VIX 1-month change -4% (risk appetite)"
@@ -324,8 +379,8 @@
      "note": "Dollar index 1-month move +2.5%"
     }
    },
-   "total": 0,
-   "max": 8
+   "total": 1,
+   "max": 10
   }
  },
  "macro": {
@@ -334,6 +389,6 @@
   "us_cpi_yoy": 3.73,
   "us_unemployment": 4.0,
   "vix": 17.69,
-  "dxy": 107.45
+  "dxy": 107.44
  }
 }
