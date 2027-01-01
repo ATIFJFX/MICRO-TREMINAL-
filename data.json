@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:46:18+00:00",
+ "updated": "2027-01-01T11:40:53+00:00",
  "factors": [
   "Rates",
   "Inflation",
@@ -62,10 +62,10 @@
     "Growth": -1,
     "Jobs": 2,
     "COT": 1,
-    "Seasonal": null,
-    "Technical": null
+    "Seasonal": 1,
+    "Technical": 1
    },
-   "total": 2
+   "total": 4
   },
   "CHF": {
    "scores": {
@@ -98,10 +98,10 @@
     "Growth": 1,
     "Jobs": -2,
     "COT": -2,
-    "Seasonal": 1,
+    "Seasonal": 0,
     "Technical": 1
    },
-   "total": -3
+   "total": -4
   },
   "NZD": {
    "scores": {
@@ -111,9 +111,9 @@
     "Jobs": -1,
     "COT": 0,
     "Seasonal": 0,
-    "Technical": 1
+    "Technical": 0
    },
-   "total": -2
+   "total": -3
   }
  },
  "cot": {
